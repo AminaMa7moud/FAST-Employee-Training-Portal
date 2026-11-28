@@ -1,0 +1,198 @@
+/* ============================================================
+   System Guide — shared styles for all learning pages
+   (system-guide.html, open-system.html, city-dashboard.html,
+    support-dashboard.html)
+   ============================================================ */
+
+/* Guide hero / intro block */
+.guide-hero {
+    padding: var(--sp-5);
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg,
+            var(--accent-soft) 0%,
+            var(--bg-elevated) 100%);
+    border: 1px solid var(--border);
+    margin-bottom: var(--sp-5);
+}
+
+.guide-hero__title {
+    font-size: clamp(1.4rem, 2.6vw, 2rem);
+    font-weight: 800;
+    margin-bottom: var(--sp-2);
+}
+
+.guide-hero__text {
+    color: var(--text-muted);
+    max-width: 680px;
+    margin: 0;
+}
+
+/* Section heading inside guide pages */
+.guide-section {
+    margin-block: var(--sp-6);
+}
+
+.guide-section__title {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    font-size: 1.25rem;
+    font-weight: 800;
+    margin-bottom: var(--sp-3);
+    padding-bottom: var(--sp-2);
+    border-bottom: 2px solid var(--accent-soft);
+}
+
+.guide-section__title::before {
+    content: "";
+    width: 6px;
+    height: 22px;
+    border-radius: 3px;
+    background: var(--accent);
+}
+
+/* Learning progress bar host */
+.learning-progress {
+    margin-block: var(--sp-4);
+    padding: var(--sp-3) var(--sp-4);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-elevated);
+}
+
+/* Tabs list used on city-dashboard (Orders tabs) */
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 6px;
+    background: var(--bg-muted);
+    border-radius: 12px;
+    margin-bottom: var(--sp-4);
+}
+
+.tab {
+    padding: 8px 14px;
+    border: 0;
+    background: transparent;
+    border-radius: 8px;
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: .9rem;
+    transition: background var(--t-fast), color var(--t-fast);
+    cursor: pointer;
+}
+
+.tab:hover {
+    color: var(--text);
+}
+
+.tab.active {
+    background: var(--surface);
+    color: var(--accent);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Feature grid for city-dashboard sections */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: var(--sp-4);
+}
+
+/* Comparison card pair (Money Approve vs Money Credit, Active vs Archive) */
+.compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-4);
+    margin-block: var(--sp-4);
+}
+
+.compare__card {
+    padding: var(--sp-4);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--surface);
+}
+
+.compare__card--accent {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+}
+
+.compare__title {
+    font-weight: 800;
+    margin-bottom: 4px;
+    font-size: 1.02rem;
+}
+
+.compare__text {
+    color: var(--text-muted);
+    font-size: .9rem;
+    margin: 0;
+}
+
+/* Restaurant state pills */
+.state-pills {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+.state-pill {
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: .8rem;
+    font-weight: 700;
+    background: var(--bg-muted);
+    color: var(--text-muted);
+}
+
+.state-pill--open {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.state-pill--closed {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.state-pill--busy {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+/* Support — comment card mock */
+.comment-card {
+    padding: var(--sp-4);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    margin-block: var(--sp-3);
+}
+
+.comment-card__meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--sp-2);
+    font-size: .8rem;
+    color: var(--text-muted);
+}
+
+.comment-card__body {
+    margin-bottom: var(--sp-3);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .compare {
+        grid-template-columns: 1fr;
+    }
+
+    .guide-hero {
+        padding: var(--sp-4);
+    }
+}

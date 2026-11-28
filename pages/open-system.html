@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ازاي تفتح السيستم — FAST</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/pages/system-guide.css" />
+</head>
+
+<body data-base="../" data-page-id="open-system">
+
+    <div class="page">
+
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../index.html" data-i18n="nav.home"></a>
+            <span class="sep">/</span>
+            <a href="system-guide.html" data-i18n="nav.systemGuide"></a>
+            <span class="sep">/</span>
+            <span data-i18n="openSystem.title"></span>
+        </nav>
+
+        <!-- Hero -->
+        <header class="guide-hero">
+            <h1 class="guide-hero__title" data-i18n="openSystem.title"></h1>
+            <p class="guide-hero__text" data-i18n="openSystem.hero"></p>
+            <div class="learning-progress" data-progress></div>
+        </header>
+
+        <!-- Open system button -->
+        <section class="guide-section">
+            <h2 class="guide-section__title" data-i18n="openSystem.step1"></h2>
+            <p data-i18n="openSystem.step1Desc"></p>
+
+            <a class="btn" href="https://z-app-90b79.web.app/" target="_blank" rel="noopener noreferrer">
+                <span>🔗</span>
+                <span data-i18n="common.openLink"></span>
+            </a>
+
+            <p class="text-muted" style="font-size:.85rem;margin-top:10px">
+                <span data-i18n="openSystem.urlLabel"></span>:
+                <code>https://z-app-90b79.web.app/</code>
+            </p>
+        </section>
+
+        <!-- Numbered steps -->
+        <section class="guide-section">
+            <h2 class="guide-section__title" data-i18n="openSystem.stepsTitle"></h2>
+
+            <ol class="steps">
+
+                <!-- Step 2 -->
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="openSystem.step2"></h4>
+                        <p data-i18n="openSystem.step2Desc"></p>
+
+                        <figure class="shot" data-shot="1.png">
+                            <img class="shot__img" src="../assets/images/system/1.png" alt="Settings icon location" />
+                            <div class="shot__placeholder" hidden>
+                                <div>
+                                    <strong data-i18n="common.placeholder"></strong>
+                                    <span>assets/images/system/1.png</span>
+                                </div>
+                            </div>
+                            <figcaption class="shot__caption">
+                                <span data-i18n="openSystem.step2Caption"></span>
+                                <span class="badge badge--muted">1.png</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </li>
+
+                <!-- Step 3 -->
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="openSystem.step3"></h4>
+                        <p data-i18n="openSystem.step3Desc"></p>
+
+                        <figure class="shot" data-shot="2.png">
+                            <img class="shot__img" src="../assets/images/system/2.png" alt="Fast Login option" />
+                            <div class="shot__placeholder" hidden>
+                                <div>
+                                    <strong data-i18n="common.placeholder"></strong>
+                                    <span>assets/images/system/2.png</span>
+                                </div>
+                            </div>
+                            <figcaption class="shot__caption">
+                                <span data-i18n="openSystem.step3Caption"></span>
+                                <span class="badge badge--muted">2.png</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </li>
+
+                <!-- Step 4 -->
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="openSystem.step4"></h4>
+                        <p data-i18n="openSystem.step4Desc"></p>
+
+                        <figure class="shot" data-shot="4.png">
+                            <img class="shot__img" src="../assets/images/system/4.png" alt="Personal dashboard" />
+                            <div class="shot__placeholder" hidden>
+                                <div>
+                                    <strong data-i18n="common.placeholder"></strong>
+                                    <span>assets/images/system/4.png</span>
+                                </div>
+                            </div>
+                            <figcaption class="shot__caption">
+                                <span data-i18n="openSystem.step4Caption"></span>
+                                <span class="badge badge--muted">4.png</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </li>
+
+            </ol>
+        </section>
+
+        <!-- Important reminder -->
+        <div class="alert alert--warning" role="alert">
+            <div class="alert__icon">⚠️</div>
+            <div>
+                <div class="alert__title" data-i18n="common.important"></div>
+                <p style="margin:0" data-i18n="openSystem.reminder"></p>
+            </div>
+        </div>
+
+        <!-- Prev / Next -->
+        <nav class="pager" aria-label="Page navigation">
+            <a class="btn btn--ghost" href="system-guide.html">
+                <span>‹</span> <span data-i18n="common.prev"></span>
+            </a>
+            <a class="btn" href="city-dashboard.html">
+                <span data-i18n="common.next"></span> <span>›</span>
+            </a>
+        </nav>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+        <button class="icon-btn lightbox__close" data-action="close-lightbox" aria-label="Close">✕</button>
+        <img id="lightbox-img" alt="" />
+    </div>
+
+    <script type="module" src="../js/main.js"></script>
+    <script type="module" src="../js/page-open-system.js"></script>
+</body>
+
+</html>

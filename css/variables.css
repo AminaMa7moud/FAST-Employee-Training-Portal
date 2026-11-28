@@ -1,0 +1,97 @@
+/* ============================================================
+   FAST Training Portal — Design Tokens
+   ============================================================ */
+
+:root {
+    /* Brand */
+    --fast-red: #E53935;
+    --fast-red-dark: #C62828;
+    --fast-red-soft: #FDECEC;
+    --fast-red-soft-2: #FAD4D4;
+
+    /* Neutrals */
+    --white: #FFFFFF;
+    --gray-50: #F7F8FA;
+    --gray-100: #EEF0F3;
+    --gray-200: #E2E5EA;
+    --gray-300: #CBD0D8;
+    --gray-400: #9AA1AD;
+    --gray-500: #6B7280;
+    --gray-600: #4B5563;
+    --gray-700: #374151;
+    --charcoal: #1F2937;
+    --charcoal-900: #111827;
+
+    /* Semantic — Light (default) */
+    --bg: var(--gray-50);
+    --bg-elevated: var(--white);
+    --bg-muted: var(--gray-100);
+    --surface: var(--white);
+    --border: var(--gray-200);
+    --text: var(--charcoal);
+    --text-muted: var(--gray-500);
+    --text-inverse: var(--white);
+    --accent: var(--fast-red);
+    --accent-hover: var(--fast-red-dark);
+    --accent-soft: var(--fast-red-soft);
+    --success: #16A34A;
+    --warning: #D97706;
+    --info: #2563EB;
+
+    /* Shape & depth */
+    --radius-sm: 8px;
+    --radius: 14px;
+    --radius-lg: 20px;
+    --shadow-sm: 0 1px 2px rgba(17, 24, 39, .06);
+    --shadow: 0 6px 20px rgba(17, 24, 39, .08);
+    --shadow-lg: 0 16px 40px rgba(17, 24, 39, .12);
+
+    /* Spacing scale */
+    --sp-1: 4px;
+    --sp-2: 8px;
+    --sp-3: 12px;
+    --sp-4: 16px;
+    --sp-5: 24px;
+    --sp-6: 32px;
+    --sp-7: 48px;
+    --sp-8: 64px;
+
+    /* Typography */
+    --font-ar: 'Cairo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-en: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font: var(--font-ar);
+
+    /* Layout metrics */
+    --topbar-h: 64px;
+    --sidebar-w: 280px;
+
+    /* Motion */
+    --t-fast: 150ms ease;
+    --t: 240ms ease;
+    --t-slow: 380ms cubic-bezier(.22, .61, .36, 1);
+}
+
+/* Dark theme overrides */
+[data-theme="dark"] {
+    --bg: #0F1318;
+    --bg-elevated: #161B22;
+    --bg-muted: #1B222C;
+    --surface: #161B22;
+    --border: #2A323D;
+    --text: #E6EAF0;
+    --text-muted: #9AA6B2;
+    --text-inverse: #0F1318;
+    --accent: #FF5C57;
+    --accent-hover: #FF7A76;
+    --accent-soft: #2A1A1A;
+    --gray-50: #0F1318;
+    --gray-100: #1B222C;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4);
+    --shadow: 0 6px 20px rgba(0, 0, 0, .45);
+    --shadow-lg: 0 16px 40px rgba(0, 0, 0, .55);
+}
+
+/* English font swap (applied by language.js on <html>) */
+html[lang="en"] {
+    --font: var(--font-en);
+}

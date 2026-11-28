@@ -1,0 +1,173 @@
+/* ============================================================
+   Support Dashboard page-specific styles
+   ============================================================ */
+
+/* Support tabs cards grid */
+.support-tabs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: var(--sp-4);
+    margin-block: var(--sp-4);
+}
+
+.support-tab-card {
+    padding: var(--sp-4);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    transition: transform var(--t), box-shadow var(--t);
+}
+
+.support-tab-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+}
+
+.support-tab-card__badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: .72rem;
+    font-weight: 800;
+    background: var(--accent-soft);
+    color: var(--accent);
+    margin-bottom: var(--sp-2);
+}
+
+.support-tab-card h4 {
+    font-size: 1.02rem;
+    margin-bottom: 4px;
+}
+
+.support-tab-card p {
+    color: var(--text-muted);
+    font-size: .9rem;
+    margin: 0;
+}
+
+/* KPI / Status section */
+.kpi-box {
+    padding: var(--sp-5);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    margin-block: var(--sp-5);
+    text-align: center;
+}
+
+.kpi-box__status {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 22px;
+    border-radius: 999px;
+    background: var(--bg-muted);
+    font-weight: 800;
+    font-size: 1.05rem;
+    margin-block: var(--sp-3);
+}
+
+.kpi-box__dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--gray-400);
+    animation: pulse 1.8s ease-in-out infinite;
+}
+
+.kpi-box__dot--live {
+    background: var(--success);
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: .5;
+        transform: scale(1.15);
+    }
+}
+
+/* Live warning — bold, visually prominent */
+.live-warning {
+    padding: var(--sp-4) var(--sp-5);
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg,
+            var(--accent) 0%,
+            var(--fast-red-dark) 100%);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.6;
+    box-shadow: var(--shadow);
+    margin-block: var(--sp-4);
+    display: flex;
+    gap: var(--sp-3);
+    align-items: flex-start;
+}
+
+.live-warning__icon {
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+/* Shift swap notes card */
+.swap-notes {
+    padding: var(--sp-4);
+    border-radius: var(--radius);
+    border-inline-start: 4px solid var(--warning);
+    background: color-mix(in srgb, var(--warning) 10%, var(--surface));
+    margin-block: var(--sp-4);
+}
+
+.swap-notes__title {
+    font-weight: 800;
+    color: var(--warning);
+    margin-bottom: var(--sp-2);
+}
+
+.swap-notes ul {
+    margin: 0;
+    padding-inline-start: 1.2em;
+    color: var(--text);
+}
+
+.swap-notes li {
+    margin-bottom: 4px;
+    font-size: .93rem;
+}
+
+/* Live chat placeholder — dashed, clearly "future" */
+.live-placeholder {
+    padding: var(--sp-6) var(--sp-4);
+    border: 2px dashed var(--border);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    color: var(--text-muted);
+    margin-block: var(--sp-5);
+    background: var(--bg-muted);
+}
+
+.live-placeholder h3 {
+    color: var(--text);
+    margin-bottom: var(--sp-2);
+}
+
+.live-placeholder p {
+    margin: 0;
+}
+
+@media (max-width: 640px) {
+    .kpi-box {
+        padding: var(--sp-4);
+    }
+
+    .live-warning {
+        flex-direction: column;
+    }
+}

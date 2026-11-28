@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>داش المدينة — FAST</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/pages/system-guide.css" />
+    <link rel="stylesheet" href="../css/pages/city-dashboard.css" />
+</head>
+
+<body data-base="../" data-page-id="city-dashboard">
+
+    <div class="page">
+
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../index.html" data-i18n="nav.home"></a>
+            <span class="sep">/</span>
+            <a href="system-guide.html" data-i18n="nav.systemGuide"></a>
+            <span class="sep">/</span>
+            <span data-i18n="city.title"></span>
+        </nav>
+
+        <!-- Hero -->
+        <header class="guide-hero">
+            <h1 class="guide-hero__title" data-i18n="city.title"></h1>
+            <p class="guide-hero__text" data-i18n="city.hero"></p>
+            <div class="learning-progress" data-progress></div>
+        </header>
+
+        <!-- Intro -->
+        <section class="guide-section">
+            <p data-i18n="city.intro"></p>
+        </section>
+
+        <!-- ===================== 1. ORDERS ===================== -->
+        <section class="guide-section" id="orders">
+            <h2 class="guide-section__title" data-i18n="city.orders"></h2>
+            <p data-i18n="city.ordersDesc"></p>
+
+            <div class="tabs" role="tablist" data-tabs="orders">
+                <button class="tab active" role="tab" data-tab="newOrder" data-i18n="city.newOrder"></button>
+                <button class="tab" role="tab" data-tab="processing" data-i18n="city.processing"></button>
+                <button class="tab" role="tab" data-tab="complete" data-i18n="city.complete"></button>
+                <button class="tab" role="tab" data-tab="cancelled" data-i18n="city.cancelled"></button>
+                <button class="tab" role="tab" data-tab="approved" data-i18n="city.approved"></button>
+            </div>
+
+            <div class="order-panel" data-tab-panel="newOrder">
+                <h4 data-i18n="city.newOrder"></h4>
+                <p data-i18n="city.newOrderDesc"></p>
+            </div>
+            <div class="order-panel" data-tab-panel="processing" hidden>
+                <h4 data-i18n="city.processing"></h4>
+                <p data-i18n="city.processingDesc"></p>
+            </div>
+            <div class="order-panel" data-tab-panel="complete" hidden>
+                <h4 data-i18n="city.complete"></h4>
+                <p data-i18n="city.completeDesc"></p>
+            </div>
+            <div class="order-panel" data-tab-panel="cancelled" hidden>
+                <h4 data-i18n="city.cancelled"></h4>
+                <p data-i18n="city.cancelledDesc"></p>
+            </div>
+            <div class="order-panel" data-tab-panel="approved" hidden>
+                <h4 data-i18n="city.approved"></h4>
+                <p data-i18n="city.approvedDesc"></p>
+            </div>
+        </section>
+
+        <!-- ============= Search orders from a restaurant ============= -->
+        <section class="guide-section" id="rest-search">
+            <h2 class="guide-section__title" data-i18n="city.restSearch"></h2>
+            <p data-i18n="city.restSearchDesc"></p>
+
+            <div class="flow">
+                <div class="flow__item">
+                    <div class="flow__num">1</div>
+                    <div class="flow__text"><span data-i18n="city.restSearchStep1"></span></div>
+                </div>
+                <div class="flow__item">
+                    <div class="flow__num">2</div>
+                    <div class="flow__text"><span data-i18n="city.restSearchStep2"></span></div>
+                </div>
+                <div class="flow__item">
+                    <div class="flow__num">3</div>
+                    <div class="flow__text"><span data-i18n="city.restSearchStep3"></span></div>
+                </div>
+                <div class="flow__item">
+                    <div class="flow__num">4</div>
+                    <div class="flow__text"><span data-i18n="city.restSearchStep4"></span></div>
+                </div>
+                <div class="flow__item">
+                    <div class="flow__num">5</div>
+                    <div class="flow__text"><span data-i18n="city.restSearchStep5"></span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============= Old orders (placeholder) ============= -->
+        <section class="guide-section" id="old-orders">
+            <h2 class="guide-section__title" data-i18n="city.oldOrders"></h2>
+            <div class="alert alert--info">
+                <div class="alert__icon">⏳</div>
+                <div>
+                    <div class="alert__title" data-i18n="common.comingSoon"></div>
+                    <p style="margin:0" data-i18n="city.oldOrdersDesc"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== 2. ORDERSCHAT ===================== -->
+        <section class="guide-section" id="orderschat">
+            <h2 class="guide-section__title" data-i18n="city.ordersChat"></h2>
+            <p data-i18n="city.ordersChatDesc"></p>
+
+            <div class="compare">
+                <div class="compare__card compare__card--accent">
+                    <div class="compare__title" data-i18n="city.ordersChatActive"></div>
+                    <p class="compare__text" data-i18n="city.ordersChatActiveDesc"></p>
+                </div>
+                <div class="compare__card">
+                    <div class="compare__title" data-i18n="city.ordersChatArchive"></div>
+                    <p class="compare__text" data-i18n="city.ordersChatArchiveDesc"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== 3. WHATSAPP ===================== -->
+        <section class="guide-section" id="whatsapp">
+            <h2 class="guide-section__title" data-i18n="city.whatsapp"></h2>
+            <p data-i18n="city.whatsappDesc"></p>
+        </section>
+
+        <!-- ===================== 4. USER SEARCH ===================== -->
+        <section class="guide-section" id="user-search">
+            <h2 class="guide-section__title" data-i18n="city.userSearch"></h2>
+            <p data-i18n="city.userSearchDesc"></p>
+
+            <div class="search-demo">
+                <input type="text" data-i18n-placeholder="city.userSearchPlaceholder"
+                    placeholder="رقم الموبايل أو الاسم" />
+                <button class="btn" type="button" data-i18n="city.userSearchBtn"></button>
+            </div>
+            <p class="text-muted" style="font-size:.85rem;margin-top:8px" data-i18n="city.userSearchNote"></p>
+        </section>
+
+        <!-- ===================== 5. RESTAURANT ===================== -->
+        <section class="guide-section" id="restaurant">
+            <h2 class="guide-section__title" data-i18n="city.restaurant"></h2>
+            <p data-i18n="city.restaurantDesc"></p>
+
+            <h3 style="font-size:1.05rem;margin-top:var(--sp-4)" data-i18n="city.allRest"></h3>
+            <p data-i18n="city.allRestDesc"></p>
+
+            <div class="feature-grid">
+                <div class="card">
+                    <div class="card__title" data-i18n="city.deliveryPrices"></div>
+                    <p class="card__text" data-i18n="city.deliveryPricesDesc"></p>
+                </div>
+                <div class="card">
+                    <div class="card__title" data-i18n="city.menuEditing"></div>
+                    <p class="card__text" data-i18n="city.menuEditingDesc"></p>
+                </div>
+                <div class="card">
+                    <div class="card__title" data-i18n="city.restState"></div>
+                    <p class="card__text" data-i18n="city.restStateDesc"></p>
+                    <div class="state-pills">
+                        <span class="state-pill state-pill--open" data-i18n="city.stateOpen"></span>
+                        <span class="state-pill state-pill--closed" data-i18n="city.stateClosed"></span>
+                        <span class="state-pill state-pill--busy" data-i18n="city.stateBusy"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== 6. FINANCE & REPORTS ===================== -->
+        <section class="guide-section" id="finance">
+            <h2 class="guide-section__title" data-i18n="city.finance"></h2>
+            <p data-i18n="city.financeDesc"></p>
+
+            <div class="finance-compare">
+                <div class="card">
+                    <div class="card__title" data-i18n="city.moneyApprove"></div>
+                    <p class="card__text" data-i18n="city.moneyApproveDesc"></p>
+                </div>
+                <div class="card">
+                    <div class="card__title" data-i18n="city.moneyCredit"></div>
+                    <p class="card__text" data-i18n="city.moneyCreditDesc"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prev / Next -->
+        <nav class="pager" aria-label="Page navigation">
+            <a class="btn btn--ghost" href="open-system.html">
+                <span>‹</span> <span data-i18n="common.prev"></span>
+            </a>
+            <a class="btn" href="support-dashboard.html">
+                <span data-i18n="common.next"></span> <span>›</span>
+            </a>
+        </nav>
+
+    </div>
+
+    <script type="module" src="../js/main.js"></script>
+    <script type="module" src="../js/page-city-dashboard.js"></script>
+</body>
+
+</html>
