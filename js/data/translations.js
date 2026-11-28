@@ -260,14 +260,39 @@ export const translations = {
 
     // ================= CUSTOMER CASES =================
     "cases.title": "الحالات الخاصة بالعملاء",
-    "cases.intro": "هذا القسم مخصص لشرح الحالات الخاصة وكيفية التعامل معها.",
+    "cases.intro":
+      "هنا هنشرح الحالات الخاصة بالعملاء وإزاي تتعامل معاها خطوة بخطوة.",
     "cases.placeholderTitle": "الحالات قادمة قريبًا",
     "cases.placeholderDesc":
-      "لم يتم توفير الحالات بعد. سيتم إضافتها هنا قريبًا.",
+      "لم يتم توفير الحالات الحقيقية بعد. الكروت اللي تحت دي مجرد نموذج لشكل الحالة اللي هتظهر، وهتتبدل بالحالات الفعلية قريبًا.",
+
+    "cases.templateTitle": "شكل الحالة",
+    "cases.templateDesc": "كل حالة هتظهر في كارت فيه البيانات الأساسية:",
+    "cases.badgeTemplate": "نموذج",
+
+    "cases.tplTitle": "عنوان الحالة",
+    "cases.tplDesc": "وصف مختصر للحالة، بيوضح إيه اللي حصل وإيه المشكلة.",
+    "cases.tplWhen": "متى تحدث؟",
+    "cases.tplWhenValue": "الظروف اللي بتحصل فيها الحالة دي.",
+    "cases.tplAction": "الإجراء المطلوب",
+    "cases.tplActionValue": "الخطوة الأساسية اللي المفروض تتعمل لحل الحالة.",
+
+    "cases.howTitle": "إزاي تستخدم الصفحة",
+    "cases.howDesc": "لما تقرأ أي حالة، اتبع الخطوات دي:",
+    "cases.howStep1": "اقرأ عنوان الحالة والوصف",
+    "cases.howStep1Desc": "افهم الحالة كويس قبل ما تبدأ تتصرف.",
+    "cases.howStep2": "راجع متى تحدث",
+    "cases.howStep2Desc": "اعرف إيه الظروف اللي بتخلي الحالة دي تحصل.",
+    "cases.howStep3": "اتبع الإجراء المطلوب",
+    "cases.howStep3Desc":
+      "كل حالة هيكون فيها خطوات معالجة واضحة، اتبعها بالترتيب.",
+    "cases.howStep4": "راجع الملاحظات المهمة",
+    "cases.howStep4Desc":
+      "في كل حالة هتلاقي ملاحظات مهمة، اقراها عشان متكررش نفس الغلط.",
 
     // ================= SUGGESTIONS =================
     "suggestions.title": "عندك فكرة أو اقتراح؟",
-    "suggestions.intro": "شاركنا فكرتك أو اقتراحك لتحسين العمل.",
+    "suggestions.intro": "شاركنا فكرتك أو اقتراحك لتحسين العمل. اقتراحك بيفرق.",
     "suggestions.name": "اسم الموظف",
     "suggestions.team": "الفريق",
     "suggestions.teamCS": "Customer Service",
@@ -284,10 +309,32 @@ export const translations = {
     "suggestions.successNote":
       "ملاحظة: هذه نسخة تجريبية، الإرسال الفعلي يتطلب ربط قاعدة بيانات.",
     "suggestions.required": "هذا الحقل مطلوب",
+    "suggestions.selectPlaceholder": "اختر...",
+    "suggestions.demoNote":
+      "هذا النموذج للعرض فقط — لن يتم حفظ البيانات في أي مكان حاليًا.",
 
     // Not found
     "notfound.title": "الصفحة غير موجودة",
     "notfound.desc": "الصفحة التي تبحث عنها غير موجودة.",
+
+    // ================= SYSTEM GUIDE (landing) =================
+    "guide.title": "طريقة استخدام السيستم",
+    "guide.hero":
+      "دليل شامل بيغطي كل مراحل استخدام سيستم FAST — من فتح السيستم لحد الداشبورد والدعم.",
+    "guide.intro":
+      "القسم ده مقسّم لـ 3 مراحل أساسية. ابدأ بالمرحلة الأولى وامشي بالترتيب عشان تجمع كل المهارات اللي محتاجها.",
+    "guide.sectionsTitle": "مراحل الدليل",
+    "guide.card1Desc":
+      "خطوات فتح سيستم FAST وتسجيل الدخول والوصول للداشبورد الشخصي.",
+    "guide.card2Desc":
+      "شرح داش المدينة: الأوردرات، الشات، البحث عن العملاء، المطاعم، والتقارير المالية.",
+    "guide.card3Desc":
+      "شرح داش الدعم: الكومنتس، التحديثات، Schedule، Shift Swap، وKPI.",
+    "guide.openCta": "افتح الشرح",
+    "guide.visited": "تمت الزيارة",
+    "guide.tipTitle": "ابدأ من الأول",
+    "guide.tipText":
+      "اتعلم المراحل بالترتيب عشان تبني فهم متكامل. تقدر ترجع لأي مرحلة في أي وقت من القائمة الجانبية.",
   },
 
   en: {
@@ -560,14 +607,42 @@ export const translations = {
     // ================= CUSTOMER CASES =================
     "cases.title": "Special Customer Cases",
     "cases.intro":
-      "This section explains special cases and how to handle them.",
+      "Here we explain special customer cases and how to handle them step by step.",
     "cases.placeholderTitle": "Cases coming soon",
     "cases.placeholderDesc":
-      "The cases have not been provided yet. They will be added here soon.",
+      "The actual cases have not been provided yet. The cards below are just a sample of the layout that will be used; they will be replaced with the real cases soon.",
+
+    "cases.templateTitle": "Case layout",
+    "cases.templateDesc":
+      "Each case will appear in a card containing the key information:",
+    "cases.badgeTemplate": "Template",
+
+    "cases.tplTitle": "Case title",
+    "cases.tplDesc":
+      "A short description of the case — what happened and what the issue is.",
+    "cases.tplWhen": "When does it happen?",
+    "cases.tplWhenValue": "The situations in which this case occurs.",
+    "cases.tplAction": "Required action",
+    "cases.tplActionValue":
+      "The main step that should be taken to handle the case.",
+
+    "cases.howTitle": "How to use this page",
+    "cases.howDesc": "When you read any case, follow these steps:",
+    "cases.howStep1": "Read the case title and description",
+    "cases.howStep1Desc": "Understand the case well before you start acting.",
+    "cases.howStep2": "Check when it happens",
+    "cases.howStep2Desc": "Know the situations that trigger this case.",
+    "cases.howStep3": "Follow the required action",
+    "cases.howStep3Desc":
+      "Each case includes clear handling steps — follow them in order.",
+    "cases.howStep4": "Review the important notes",
+    "cases.howStep4Desc":
+      "Every case has important notes — read them so you don't repeat the same mistake.",
 
     // ================= SUGGESTIONS =================
     "suggestions.title": "Have an idea or suggestion?",
-    "suggestions.intro": "Share your idea or suggestion to improve the work.",
+    "suggestions.intro":
+      "Share your idea or suggestion to improve the work. Your input matters.",
     "suggestions.name": "Employee name",
     "suggestions.team": "Team",
     "suggestions.teamCS": "Customer Service",
@@ -584,8 +659,30 @@ export const translations = {
     "suggestions.successNote":
       "Note: this is a demo version; real submission requires backend integration.",
     "suggestions.required": "This field is required",
+    "suggestions.selectPlaceholder": "Select...",
+    "suggestions.demoNote":
+      "This form is for demonstration only — data is not saved anywhere yet.",
 
     "notfound.title": "Page not found",
     "notfound.desc": "The page you are looking for does not exist.",
+
+    // ================= SYSTEM GUIDE (landing) =================
+    "guide.title": "System Guide",
+    "guide.hero":
+      "A complete guide covering every stage of using the FAST system — from opening the system to the dashboards and support.",
+    "guide.intro":
+      "This section is split into 3 main stages. Start with the first and go in order to build all the skills you need.",
+    "guide.sectionsTitle": "Guide stages",
+    "guide.card1Desc":
+      "Steps to open the FAST system, log in, and reach your personal dashboard.",
+    "guide.card2Desc":
+      "City Dashboard explained: orders, chat, user search, restaurants, and financial reports.",
+    "guide.card3Desc":
+      "Support Dashboard explained: comments, updates, Schedule, Shift Swap, and KPI.",
+    "guide.openCta": "Open guide",
+    "guide.visited": "Visited",
+    "guide.tipTitle": "Start from the beginning",
+    "guide.tipText":
+      "Learn the stages in order to build a complete understanding. You can return to any stage at any time from the sidebar.",
   },
 };

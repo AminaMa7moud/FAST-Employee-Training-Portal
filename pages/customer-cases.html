@@ -4,23 +4,144 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Customer Cases — FAST</title>
+    <title>الحالات الخاصة بالعملاء — FAST</title>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/pages/system-guide.css" />
 </head>
 
 <body data-base="../" data-page-id="customer-cases">
+
     <div class="page">
-        <h1 class="page-title" data-i18n="cases.title"></h1>
-        <p class="text-muted" data-i18n="cases.intro"></p>
-        <div class="alert alert--info">
+
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../index.html" data-i18n="nav.home"></a>
+            <span class="sep">/</span>
+            <span data-i18n="cases.title"></span>
+        </nav>
+
+        <!-- Hero -->
+        <header class="guide-hero">
+            <h1 class="guide-hero__title" data-i18n="cases.title"></h1>
+            <p class="guide-hero__text" data-i18n="cases.intro"></p>
+        </header>
+
+        <!-- Placeholder alert -->
+        <div class="alert alert--info" role="status">
             <div class="alert__icon">⏳</div>
             <div>
                 <div class="alert__title" data-i18n="cases.placeholderTitle"></div>
-                <p data-i18n="cases.placeholderDesc" style="margin:0"></p>
+                <p style="margin:0" data-i18n="cases.placeholderDesc"></p>
             </div>
         </div>
+
+        <!-- What a case will look like -->
+        <section class="guide-section" id="case-template">
+            <h2 class="guide-section__title" data-i18n="cases.templateTitle"></h2>
+            <p data-i18n="cases.templateDesc"></p>
+
+            <div class="case-grid">
+
+                <!-- Template card 1 -->
+                <article class="case-card case-card--template">
+                    <div class="case-card__head">
+                        <span class="case-card__index">01</span>
+                        <span class="badge badge--muted" data-i18n="cases.badgeTemplate"></span>
+                    </div>
+                    <h3 class="case-card__title" data-i18n="cases.tplTitle"></h3>
+                    <p class="case-card__desc" data-i18n="cases.tplDesc"></p>
+                    <dl class="case-card__meta">
+                        <dt data-i18n="cases.tplWhen"></dt>
+                        <dd data-i18n="cases.tplWhenValue"></dd>
+                        <dt data-i18n="cases.tplAction"></dt>
+                        <dd data-i18n="cases.tplActionValue"></dd>
+                    </dl>
+                </article>
+
+                <!-- Template card 2 -->
+                <article class="case-card case-card--template">
+                    <div class="case-card__head">
+                        <span class="case-card__index">02</span>
+                        <span class="badge badge--muted" data-i18n="cases.badgeTemplate"></span>
+                    </div>
+                    <h3 class="case-card__title" data-i18n="cases.tplTitle"></h3>
+                    <p class="case-card__desc" data-i18n="cases.tplDesc"></p>
+                    <dl class="case-card__meta">
+                        <dt data-i18n="cases.tplWhen"></dt>
+                        <dd data-i18n="cases.tplWhenValue"></dd>
+                        <dt data-i18n="cases.tplAction"></dt>
+                        <dd data-i18n="cases.tplActionValue"></dd>
+                    </dl>
+                </article>
+
+                <!-- Template card 3 -->
+                <article class="case-card case-card--template">
+                    <div class="case-card__head">
+                        <span class="case-card__index">03</span>
+                        <span class="badge badge--muted" data-i18n="cases.badgeTemplate"></span>
+                    </div>
+                    <h3 class="case-card__title" data-i18n="cases.tplTitle"></h3>
+                    <p class="case-card__desc" data-i18n="cases.tplDesc"></p>
+                    <dl class="case-card__meta">
+                        <dt data-i18n="cases.tplWhen"></dt>
+                        <dd data-i18n="cases.tplWhenValue"></dd>
+                        <dt data-i18n="cases.tplAction"></dt>
+                        <dd data-i18n="cases.tplActionValue"></dd>
+                    </dl>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- How to use this page -->
+        <section class="guide-section" id="how-to-read">
+            <h2 class="guide-section__title" data-i18n="cases.howTitle"></h2>
+            <p data-i18n="cases.howDesc"></p>
+
+            <ol class="steps">
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="cases.howStep1"></h4>
+                        <p data-i18n="cases.howStep1Desc"></p>
+                    </div>
+                </li>
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="cases.howStep2"></h4>
+                        <p data-i18n="cases.howStep2Desc"></p>
+                    </div>
+                </li>
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="cases.howStep3"></h4>
+                        <p data-i18n="cases.howStep3Desc"></p>
+                    </div>
+                </li>
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="cases.howStep4"></h4>
+                        <p data-i18n="cases.howStep4Desc"></p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Prev / Next -->
+        <nav class="pager" aria-label="Page navigation">
+            <a class="btn btn--ghost" href="support-dashboard.html">
+                <span>‹</span> <span data-i18n="common.prev"></span>
+            </a>
+            <a class="btn" href="suggestions.html">
+                <span data-i18n="common.next"></span> <span>›</span>
+            </a>
+        </nav>
+
     </div>
+
     <script type="module" src="../js/main.js"></script>
 </body>
 

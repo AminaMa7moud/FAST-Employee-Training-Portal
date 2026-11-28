@@ -4,18 +4,102 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Suggestions — FAST</title>
+    <title>عندك فكرة أو اقتراح؟ — FAST</title>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/pages/system-guide.css" />
 </head>
 
 <body data-base="../" data-page-id="suggestions">
+
     <div class="page">
-        <h1 class="page-title" data-i18n="suggestions.title"></h1>
-        <p class="text-muted" data-i18n="suggestions.intro"></p>
-        <p class="text-muted">Phase 2 will build the full form.</p>
+
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../index.html" data-i18n="nav.home"></a>
+            <span class="sep">/</span>
+            <span data-i18n="suggestions.title"></span>
+        </nav>
+
+        <!-- Hero -->
+        <header class="guide-hero">
+            <h1 class="guide-hero__title" data-i18n="suggestions.title"></h1>
+            <p class="guide-hero__text" data-i18n="suggestions.intro"></p>
+        </header>
+
+        <!-- Success message (hidden by default) -->
+        <div class="alert alert--success" id="successAlert" role="status" hidden>
+            <div class="alert__icon">✅</div>
+            <div>
+                <div class="alert__title" data-i18n="suggestions.success"></div>
+                <p style="margin:0" data-i18n="suggestions.successNote"></p>
+            </div>
+        </div>
+
+        <!-- Suggestion form -->
+        <section class="guide-section">
+            <form id="suggestionForm" novalidate>
+
+                <div class="field" data-field="name">
+                    <label for="sf-name" data-i18n="suggestions.name"></label>
+                    <input type="text" id="sf-name" name="name" autocomplete="name" />
+                    <span class="error-msg" aria-live="polite"></span>
+                </div>
+
+                <div class="field" data-field="team">
+                    <label for="sf-team" data-i18n="suggestions.team"></label>
+                    <select id="sf-team" name="team">
+                        <option value="" selected disabled data-i18n="suggestions.selectPlaceholder"></option>
+                        <option value="cs" data-i18n="suggestions.teamCS"></option>
+                        <option value="orders" data-i18n="suggestions.teamOrders"></option>
+                    </select>
+                    <span class="error-msg" aria-live="polite"></span>
+                </div>
+
+                <div class="field" data-field="title">
+                    <label for="sf-title" data-i18n="suggestions.suggestionTitle"></label>
+                    <input type="text" id="sf-title" name="title" />
+                    <span class="error-msg" aria-live="polite"></span>
+                </div>
+
+                <div class="field" data-field="category">
+                    <label for="sf-category" data-i18n="suggestions.category"></label>
+                    <select id="sf-category" name="category">
+                        <option value="" selected disabled data-i18n="suggestions.selectPlaceholder"></option>
+                        <option value="system" data-i18n="suggestions.catSystem"></option>
+                        <option value="workflow" data-i18n="suggestions.catWorkflow"></option>
+                        <option value="feature" data-i18n="suggestions.catFeature"></option>
+                        <option value="general" data-i18n="suggestions.catGeneral"></option>
+                    </select>
+                    <span class="error-msg" aria-live="polite"></span>
+                </div>
+
+                <div class="field" data-field="desc">
+                    <label for="sf-desc" data-i18n="suggestions.desc"></label>
+                    <textarea id="sf-desc" name="desc" rows="5"></textarea>
+                    <span class="error-msg" aria-live="polite"></span>
+                </div>
+
+                <button type="submit" class="btn btn--block" data-i18n="suggestions.submit"></button>
+
+                <p class="text-muted" style="font-size:.85rem;margin-top:var(--sp-3)" data-i18n="suggestions.demoNote">
+                </p>
+            </form>
+        </section>
+
+        <!-- Prev / Next -->
+        <nav class="pager" aria-label="Page navigation">
+            <a class="btn btn--ghost" href="customer-cases.html">
+                <span>‹</span> <span data-i18n="common.prev"></span>
+            </a>
+            <a class="btn" href="../index.html">
+                <span data-i18n="common.next"></span> <span>›</span>
+            </a>
+        </nav>
+
     </div>
+
     <script type="module" src="../js/main.js"></script>
+    <script type="module" src="../js/page-suggestions.js"></script>
 </body>
 
 </html>

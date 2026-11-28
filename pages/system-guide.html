@@ -4,17 +4,108 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>System Guide — FAST</title>
+    <title>طريقة استخدام السيستم — FAST</title>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/pages/system-guide.css" />
 </head>
 
 <body data-base="../" data-page-id="system-guide">
+
     <div class="page">
-        <h1 class="page-title" data-i18n="nav.systemGuide"></h1>
-        <p class="text-muted">Phase 2 will build this page.</p>
+
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../index.html" data-i18n="nav.home"></a>
+            <span class="sep">/</span>
+            <span data-i18n="nav.systemGuide"></span>
+        </nav>
+
+        <!-- Hero -->
+        <header class="guide-hero">
+            <h1 class="guide-hero__title" data-i18n="guide.title"></h1>
+            <p class="guide-hero__text" data-i18n="guide.hero"></p>
+            <div class="learning-progress" data-progress></div>
+        </header>
+
+        <!-- Intro -->
+        <section class="guide-section">
+            <p data-i18n="guide.intro"></p>
+        </section>
+
+        <!-- 3 sub-pages cards -->
+        <section class="guide-section" id="guide-cards">
+            <h2 class="guide-section__title" data-i18n="guide.sectionsTitle"></h2>
+
+            <div class="guide-cards-grid">
+
+                <!-- Card 1: Open System -->
+                <a class="guide-card" href="open-system.html" data-guide-id="open-system">
+                    <div class="guide-card__head">
+                        <span class="guide-card__num">1</span>
+                        <span class="guide-card__icon">🔓</span>
+                        <span class="guide-card__visited badge" data-visited hidden data-i18n="guide.visited"></span>
+                    </div>
+                    <h3 class="guide-card__title" data-i18n="nav.openSystem"></h3>
+                    <p class="guide-card__desc" data-i18n="guide.card1Desc"></p>
+                    <span class="guide-card__cta">
+                        <span data-i18n="guide.openCta"></span> <span>‹</span>
+                    </span>
+                </a>
+
+                <!-- Card 2: City Dashboard -->
+                <a class="guide-card" href="city-dashboard.html" data-guide-id="city-dashboard">
+                    <div class="guide-card__head">
+                        <span class="guide-card__num">2</span>
+                        <span class="guide-card__icon">🏙️</span>
+                        <span class="guide-card__visited badge" data-visited hidden data-i18n="guide.visited"></span>
+                    </div>
+                    <h3 class="guide-card__title" data-i18n="nav.cityDashboard"></h3>
+                    <p class="guide-card__desc" data-i18n="guide.card2Desc"></p>
+                    <span class="guide-card__cta">
+                        <span data-i18n="guide.openCta"></span> <span>‹</span>
+                    </span>
+                </a>
+
+                <!-- Card 3: Support Dashboard -->
+                <a class="guide-card" href="support-dashboard.html" data-guide-id="support-dashboard">
+                    <div class="guide-card__head">
+                        <span class="guide-card__num">3</span>
+                        <span class="guide-card__icon">🎧</span>
+                        <span class="guide-card__visited badge" data-visited hidden data-i18n="guide.visited"></span>
+                    </div>
+                    <h3 class="guide-card__title" data-i18n="nav.supportDashboard"></h3>
+                    <p class="guide-card__desc" data-i18n="guide.card3Desc"></p>
+                    <span class="guide-card__cta">
+                        <span data-i18n="guide.openCta"></span> <span>‹</span>
+                    </span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Guidance alert -->
+        <div class="alert alert--info" role="status">
+            <div class="alert__icon">💡</div>
+            <div>
+                <div class="alert__title" data-i18n="guide.tipTitle"></div>
+                <p style="margin:0" data-i18n="guide.tipText"></p>
+            </div>
+        </div>
+
+        <!-- Prev / Next -->
+        <nav class="pager" aria-label="Page navigation">
+            <a class="btn btn--ghost" href="../index.html">
+                <span>‹</span> <span data-i18n="common.prev"></span>
+            </a>
+            <a class="btn" href="open-system.html">
+                <span data-i18n="common.next"></span> <span>›</span>
+            </a>
+        </nav>
+
     </div>
+
     <script type="module" src="../js/main.js"></script>
+    <script type="module" src="../js/page-system-guide.js"></script>
 </body>
 
 </html>

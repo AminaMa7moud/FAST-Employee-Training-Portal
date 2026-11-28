@@ -1,198 +1,172 @@
 /* ============================================================
-   System Guide — shared styles for all learning pages
-   (system-guide.html, open-system.html, city-dashboard.html,
-    support-dashboard.html)
+   Customer Cases — card grid
    ============================================================ */
 
-/* Guide hero / intro block */
-.guide-hero {
-    padding: var(--sp-5);
-    border-radius: var(--radius-lg);
-    background: linear-gradient(135deg,
-            var(--accent-soft) 0%,
-            var(--bg-elevated) 100%);
-    border: 1px solid var(--border);
-    margin-bottom: var(--sp-5);
-}
-
-.guide-hero__title {
-    font-size: clamp(1.4rem, 2.6vw, 2rem);
-    font-weight: 800;
-    margin-bottom: var(--sp-2);
-}
-
-.guide-hero__text {
-    color: var(--text-muted);
-    max-width: 680px;
-    margin: 0;
-}
-
-/* Section heading inside guide pages */
-.guide-section {
-    margin-block: var(--sp-6);
-}
-
-.guide-section__title {
-    display: flex;
-    align-items: center;
-    gap: var(--sp-2);
-    font-size: 1.25rem;
-    font-weight: 800;
-    margin-bottom: var(--sp-3);
-    padding-bottom: var(--sp-2);
-    border-bottom: 2px solid var(--accent-soft);
-}
-
-.guide-section__title::before {
-    content: "";
-    width: 6px;
-    height: 22px;
-    border-radius: 3px;
-    background: var(--accent);
-}
-
-/* Learning progress bar host */
-.learning-progress {
+.case-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--sp-4);
     margin-block: var(--sp-4);
-    padding: var(--sp-3) var(--sp-4);
-    border: 1px solid var(--border);
+}
+
+.case-card {
+    padding: var(--sp-4);
     border-radius: var(--radius);
-    background: var(--bg-elevated);
-}
-
-/* Tabs list used on city-dashboard (Orders tabs) */
-.tabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    padding: 6px;
-    background: var(--bg-muted);
-    border-radius: 12px;
-    margin-bottom: var(--sp-4);
-}
-
-.tab {
-    padding: 8px 14px;
-    border: 0;
-    background: transparent;
-    border-radius: 8px;
-    color: var(--text-muted);
-    font-weight: 600;
-    font-size: .9rem;
-    transition: background var(--t-fast), color var(--t-fast);
-    cursor: pointer;
-}
-
-.tab:hover {
-    color: var(--text);
-}
-
-.tab.active {
+    border: 1px solid var(--border);
     background: var(--surface);
-    color: var(--accent);
     box-shadow: var(--shadow-sm);
+    transition: transform var(--t), box-shadow var(--t), border-color var(--t);
 }
 
-/* Feature grid for city-dashboard sections */
-.feature-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: var(--sp-4);
+.case-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+    border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
 }
 
-/* Comparison card pair (Money Approve vs Money Credit, Active vs Archive) */
-.compare {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--sp-4);
-    margin-block: var(--sp-4);
+.case-card--template {
+    border-style: dashed;
+    background:
+        repeating-linear-gradient(45deg,
+            var(--bg-muted) 0 10px,
+            transparent 10px 20px),
+        var(--surface);
 }
 
-.compare__card {
-    padding: var(--sp-4);
-    border-radius: var(--radius);
-    border: 1px solid var(--border);
-    background: var(--surface);
-}
-
-.compare__card--accent {
-    border-color: var(--accent);
-    background: var(--accent-soft);
-}
-
-.compare__title {
-    font-weight: 800;
-    margin-bottom: 4px;
-    font-size: 1.02rem;
-}
-
-.compare__text {
-    color: var(--text-muted);
-    font-size: .9rem;
-    margin: 0;
-}
-
-/* Restaurant state pills */
-.state-pills {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-    margin-top: 8px;
-}
-
-.state-pill {
-    padding: 4px 12px;
-    border-radius: 999px;
-    font-size: .8rem;
-    font-weight: 700;
-    background: var(--bg-muted);
-    color: var(--text-muted);
-}
-
-.state-pill--open {
-    background: #dcfce7;
-    color: #166534;
-}
-
-.state-pill--closed {
-    background: #fee2e2;
-    color: #991b1b;
-}
-
-.state-pill--busy {
-    background: #fef3c7;
-    color: #92400e;
-}
-
-/* Support — comment card mock */
-.comment-card {
-    padding: var(--sp-4);
-    border-radius: var(--radius);
-    border: 1px solid var(--border);
-    background: var(--surface);
-    margin-block: var(--sp-3);
-}
-
-.comment-card__meta {
+.case-card__head {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: var(--sp-2);
-    font-size: .8rem;
+}
+
+.case-card__index {
+    font-family: var(--font-en);
+    font-weight: 800;
+    font-size: .85rem;
+    color: var(--accent);
+    letter-spacing: .05em;
+}
+
+.case-card__title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: var(--sp-2);
+    color: var(--text);
+}
+
+.case-card__desc {
     color: var(--text-muted);
+    font-size: .9rem;
+    margin: 0 0 var(--sp-3);
 }
 
-.comment-card__body {
-    margin-bottom: var(--sp-3);
+.case-card__meta {
+    margin: 0;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 6px var(--sp-2);
+    font-size: .85rem;
 }
 
-/* Responsive */
-@media (max-width: 640px) {
-    .compare {
-        grid-template-columns: 1fr;
-    }
+.case-card__meta dt {
+    color: var(--text-muted);
+    font-weight: 700;
+}
 
-    .guide-hero {
-        padding: var(--sp-4);
-    }
+.case-card__meta dd {
+    margin: 0;
+    color: var(--text);
+}
+
+/* ============================================================
+   System Guide landing — cards for the 3 sub-guides
+   ============================================================ */
+
+.guide-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: var(--sp-4);
+    margin-block: var(--sp-4);
+}
+
+.guide-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-2);
+    padding: var(--sp-4);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--t), box-shadow var(--t), border-color var(--t);
+    text-decoration: none;
+    color: inherit;
+}
+
+.guide-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+    border-color: var(--accent);
+}
+
+.guide-card__head {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    margin-bottom: var(--sp-2);
+}
+
+.guide-card__num {
+    display: inline-grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 800;
+    font-size: .95rem;
+    font-family: var(--font-en);
+}
+
+.guide-card__icon {
+    font-size: 1.4rem;
+    line-height: 1;
+}
+
+.guide-card__visited {
+    margin-inline-start: auto;
+}
+
+.guide-card__visited[hidden] {
+    display: none !important;
+}
+
+.guide-card__title {
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin: 0;
+    color: var(--text);
+}
+
+.guide-card__desc {
+    color: var(--text-muted);
+    font-size: .92rem;
+    margin: 0;
+    flex: 1;
+}
+
+.guide-card__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--accent);
+    font-weight: 700;
+    font-size: .9rem;
+    margin-top: var(--sp-2);
+}
+
+.guide-card:hover .guide-card__cta {
+    gap: 10px;
 }
