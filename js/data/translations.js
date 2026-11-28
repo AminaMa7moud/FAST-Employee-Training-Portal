@@ -77,78 +77,112 @@ export const translations = {
     "openSystem.step4Caption": "الداشبورد الشخصي بعد تسجيل الدخول",
     "openSystem.reminder": "متنساش تضغط START SHIFT أول ما تبدأ الشيفت.",
 
+    // ================= CITY DASHBOARD =================
     "city.title": "داش المدينة",
-    "city.intro":
-      "أول حاجة ادخل على المدينة اللي عايز تشوف بياناتها، وهتظهر لك داشبورد المدينة.",
-    "city.orders": "Orders",
-    "city.ordersDesc":
-      "قسم الأوردرات يحتوي على كل الأوردرات الخاصة بالمدينة المختارة، وفيه 5 تابات.",
-    "city.newOrder": "New Order",
-    "city.newOrderDesc":
-      "لما العميل يعمل أوردر جديد، بيظهر هنا في الأول. الأوردر لسه ما ظهرش عند المطعم.",
-    "city.processing": "Processing",
-    "city.processingDesc":
-      "الأوردرات اللي لسه ما اتسلمتش للعميل. ممكن تكون بتتحضر، أو جاهزة عند المطعم، أو مع المندوب في الطريق للعميل.",
-    "city.complete": "Complete",
-    "city.completeDesc": "الأوردرات اللي اتسلمت للعميل بنجاح.",
-    "city.cancelled": "Cancelled",
-    "city.cancelledDesc":
-      "كل الأوردرات الملغية، وبيظهر سبب الإلغاء بجانب كل أوردر.",
-    "city.approved": "Approved",
-    "city.approvedDesc":
-      "الأوردرات المعتمدة. لمعرفة المزيد عن التعامل مع الإيصالات، راجع شرح OrdersChat.",
-    "city.ordersChat": "OrdersChat",
-    "city.ordersChatDesc":
-      "هذا القسم مرتبط بشات اللوجيستيكس والدعم. لو واجهت مشكلة وتركت الأوردر، تقدر ترجع لشات اللوجيستيكس من الداشبورد.",
-    "city.ordersChatActive": "Active",
-    "city.ordersChatActiveDesc": "لو الرسالة اتبعتت قريب.",
-    "city.ordersChatArchive": "Archive",
-    "city.ordersChatArchiveDesc": "لو عدت كام دقيقة.",
-    "city.whatsapp": "WhatsApp",
-    "city.whatsappDesc": "قسم واتساب الخاص بجروبات المطاعم، للتواصل من خلالها.",
-    "city.userSearch": "User Search",
-    "city.userSearchDesc":
-      "البحث عن العملاء برقم الموبايل أو الاسم، ويعرض السيستم بيانات العميل.",
-    "city.restaurant": "Restaurant",
-    "city.restaurantDesc":
-      "قسم داشبورد المطاعم، وفيه All Rest لعرض كل مطاعم المدينة المختارة.",
-    "city.allRest": "All Rest",
-    "city.allRestDesc":
-      "استخدم All Rest لعرض كل المطاعم التابعة للمدينة المختارة. لما تختار مطعم، تقدر تشوف بياناته.",
-    "city.deliveryPrices": "Delivery Prices",
-    "city.deliveryPricesDesc": "بيانات أسعار التوصيل للمطعم.",
-    "city.menuEditing": "Menu Editing",
-    "city.menuEditingDesc": "بيانات متعلقة بتعديل قائمة الطعام الخاصة بالمطعم.",
-    "city.restState": "Rest State",
-    "city.restStateDesc": "يعرض حالة المطعم الحالية في التطبيق.",
-    "city.stateOpen": "Open",
-    "city.stateClosed": "Closed",
-    "city.stateBusy": "Busy",
-    "city.finance": "Finance & Reports",
-    "city.financeDesc": "يحتوي على الموافقات المرفوعة للعملاء.",
-    "city.moneyApprove": "Money Approve",
-    "city.moneyApproveDesc":
-      "تعويضات أو مبالغ مرتجعة للعميل تُضاف لمحفظة التطبيق.",
-    "city.moneyCredit": "Money Credit",
-    "city.moneyCreditDesc":
-      "تعويضات للعميل تُضاف لمحفظة خارجية أو خدمة دفع، مثل InstaPay أو Vodafone Cash.",
-    "city.oldOrders": "البحث عن أوردرات قديمة",
-    "city.restSearch": "البحث عن أوردرات مطعم معين",
-
     "city.hero":
       "اتعلم إزاي تستخدم داش المدينة: الأوردرات، الشات، البحث عن العملاء، المطاعم، والتقارير المالية.",
-    "city.restSearchDesc": "لو محتاج تشوف أوردرات مطعم معين، اتبع الخطوات دي.",
+    "city.intro":
+      "أول حاجة بتدخل على المدينة اللي عايز تشوف بياناتها، وهتظهر لك داشبورد المدينة بالشكل الموضح.",
+
+    "city.orders": "Orders",
+    "city.ordersDesc": "هتلاقي فيه أوردرات المدينة كلها، وعندك 5 تابات.",
+    "city.newOrder": "New Order",
+    "city.newOrderDesc":
+      "أول ما العميل يطلب أوردر بيبقى في الخانة دي، وبيكون لسه مظهرش عند المطعم.",
+    "city.processing": "Processing",
+    "city.processingDesc":
+      "الأوردرات اللي لسه موصلتش للعميل، سواء كانت في التحضير أو جاهزة في المطعم أو مع المندوب في الطريق للعميل.",
+    "city.complete": "Complete",
+    "city.completeDesc": "الأوردرات اللي وصلت للعميل.",
+    "city.cancelled": "Cancelled",
+    "city.cancelledDesc": "كل الأوردرات الملغية، وبيكون جنبها سبب الإلغاء.",
+    "city.approved": "Approved",
+    "city.approvedDesc":
+      "الأوردرات اللي اتقبلت من السيستم ووصلت للمطعم بس المطعم معملش لسه تحضير. لو عايز تعرف إزاي تتعامل مع الريسيت، اضغط على الزر أدناه واختار OrdersChat.",
+    "city.approvedLink": "روح لشرح OrdersChat",
+
+    "city.restSearch": "البحث عن أوردرات مطعم معين",
+    "city.restSearchDesc": "لو عايز تبحث على أوردر مطعم معين، اتبع الخطوات دي:",
     "city.restSearchStep1": "اضغط على All",
-    "city.restSearchStep2": "هتظهر لك قائمة المطاعم",
-    "city.restSearchStep3": "ابحث باسم المطعم",
-    "city.restSearchStep4": "اختار المطعم",
-    "city.restSearchStep5": "هتظهر لك أوردرات المطعم",
+    "city.restSearchStep2": "بتظهر لك المطاعم كلها",
+    "city.restSearchStep3": "ابدأ تدخل اسم المطعم",
+    "city.restSearchStep4": "لما تختار المطعم",
+    "city.restSearchStep5": "بيظهر لك أوردراته بس",
+
+    "city.oldOrders": "البحث عن أوردر قديم في يوم مختلف",
     "city.oldOrdersDesc":
-      "خطوات البحث عن أوردر قديم من يوم تاني هتتضاف قريبًا مع الصور التوضيحية.",
+      "لو عايز تبحث على أوردر قديم في يوم مختلف، اتبع الخطوات دي:",
+    "city.oldOrdersStep1":
+      "اضغط على علامة السيرش (Search) وهتوجهك على صفحة تانية.",
+    "city.oldOrdersStep2": "بعدها اضغط على علامة الفلتر (Filter).",
+    "city.oldOrdersStep3": "هيظهر لك Calendar، اختار اليوم اللي أنت عايزه.",
+    "city.oldOrdersStep4": "اضغط على زر تحميل (Download).",
+    "city.oldOrdersStep5": "هتظهر لك أوردرات اليوم كله.",
+    "city.oldOrdersNote":
+      "متنساش إن الأوردرات القديمة كلها هتلاقيها في Complete و Cancelled. ولو في تاسك في يوم فات، هتلاقيه في Processing.",
+
+    "city.ordersChat": "OrdersChat",
+    "city.ordersChatDesc":
+      "دي خاصة بشات اللوجيستك والدعم. لو في مشكلة وخرجت من الأوردر، تقدر ترجع لشات اللوجيستك من الداشبورد. هتلاقيه في الأرشيف لو عدّ عليه كام دقيقة، ولو لسه باعته حالًا هتلاقيه في الأكتيف.",
+    "city.ordersChatActive": "Active",
+    "city.ordersChatActiveDesc": "لو الرسالة لسه باعتها حالًا.",
+    "city.ordersChatArchive": "Archive",
+    "city.ordersChatArchiveDesc": "لو عدّ عليه كام دقيقة.",
+
+    "city.whatsapp": "WhatsApp",
+    "city.whatsappDesc": "ده الواتساب اللي في جروبات المطاعم.",
+
+    "city.userSearch": "User Search",
+    "city.userSearchDesc": "بتبحث بالرقم أو بالاسم، وبيظهرلك بيانات العميل.",
     "city.userSearchPlaceholder": "رقم الموبايل أو اسم العميل",
     "city.userSearchBtn": "بحث",
     "city.userSearchNote": "النظام هيعرض بيانات العميل بعد البحث.",
 
+    "city.restaurant": "Restaurant",
+    "city.restaurantDesc": "دي فيها داش المطاعم كلها. اللي يهمك هنا All Rest.",
+    "city.allRest": "All Rest",
+    "city.allRestDesc":
+      "لو عايز تشوف مطاعم المدينة كلها، هتخش على All Rest. ولو عايز تعرف بيانات أي داتا للمطعم، بتختار المطعم.",
+    "city.deliveryPrices": "Delivery Prices",
+    "city.deliveryPricesDesc": "أسعار التوصيل الخاصة بالمطعم.",
+    "city.menuEditing": "Menu Editing",
+    "city.menuEditingDesc": "تعديل المنيو الخاص بالمطعم.",
+    "city.restState": "Rest State",
+    "city.restStateDesc":
+      "هنا هتلاقي المطاعم المفتوحة والمقفولة والمشغولة عشان تتابع حالة المطعم على الأبلكيشن.",
+    "city.stateOpen": "Open",
+    "city.stateClosed": "Closed",
+    "city.stateBusy": "Busy",
+
+    "city.finance": "Finance & Reports",
+    "city.financeDesc": "ده الأبروفات اللي مرفوعة للعملاء.",
+    "city.moneyApprove": "Money Approve",
+    "city.moneyApproveDesc": "التعويض أو استرداد الأموال على محفظة الأبلكيشن.",
+    "city.moneyCredit": "Money Credit",
+    "city.moneyCreditDesc":
+      "التعويضات بس بتكون على محفظة خارجية زي إنستاباي أو فودافون كاش.",
+
+    // Image captions — city dashboard
+    "city.imgOverview": "شكل داشبورد المدينة بعد الدخول",
+    "city.imgNewOrder": "تاب New Order",
+    "city.imgProcessing": "تاب Processing",
+    "city.imgComplete": "تاب Complete",
+    "city.imgCancelled": "تاب Cancelled",
+    "city.imgApproved": "تاب Approved",
+    "city.imgAllList": "قائمة المطاعم بعد الضغط على All",
+    "city.imgRestOrders": "أوردرات مطعم معين بعد اختياره",
+    "city.imgOldSearchIcon": "علامة السيرش للبحث عن أوردر قديم",
+    "city.imgOldSearchPage": "صفحة البحث بعد الضغط وعلامة الفلتر",
+    "city.imgOldCalendar": "Calendar لاختيار اليوم",
+    "city.imgOldDownload": "زر التحميل ونتيجة أوردرات اليوم",
+    "city.imgOrdersChat": "OrdersChat — Active و Archive",
+    "city.imgWhatsapp": "واتساب جروبات المطاعم",
+    "city.imgUserSearch": "نتيجة البحث في User Search",
+    "city.imgAllRest": "قائمة All Rest",
+    "city.imgRestData": "بيانات المطعم (Delivery Prices / Menu Editing)",
+    "city.imgRestState": "حالات المطعم (Open / Closed / Busy)",
+    "city.imgFinance": "Finance & Reports — Money Approve vs Money Credit",
+    // ================= SUPPORT DASHBOARD =================
     "support.title": "داش الدعم",
     "support.intro":
       "أول ما تدخل داش الدعم، ممكن تظهر لك بعض التعليقات أو التحديثات. لازم تعلمها كمقروءة قبل الدخول للداشبورد.",
@@ -184,12 +218,14 @@ export const translations = {
     "support.livePlaceholderDesc":
       "سيتم إضافة شرح مفصل للوحة الشات المباشر قريبًا.",
 
+    // ================= CUSTOMER CASES =================
     "cases.title": "الحالات الخاصة بالعملاء",
     "cases.intro": "هذا القسم مخصص لشرح الحالات الخاصة وكيفية التعامل معها.",
     "cases.placeholderTitle": "الحالات قادمة قريبًا",
     "cases.placeholderDesc":
       "لم يتم توفير الحالات بعد. سيتم إضافتها هنا قريبًا.",
 
+    // ================= SUGGESTIONS =================
     "suggestions.title": "عندك فكرة أو اقتراح؟",
     "suggestions.intro": "شاركنا فكرتك أو اقتراحك لتحسين العمل.",
     "suggestions.name": "اسم الموظف",
@@ -289,85 +325,119 @@ export const translations = {
     "openSystem.reminder":
       "Do not forget to click START SHIFT as soon as you start your shift.",
 
+    // ================= CITY DASHBOARD =================
+    // ================= CITY DASHBOARD =================
     "city.title": "City Dashboard",
-    "city.intro":
-      "First, enter the city whose data you want to view. The city's dashboard will appear.",
-    "city.orders": "Orders",
-    "city.ordersDesc":
-      "The Orders section contains all orders related to the selected city, with 5 tabs.",
-    "city.newOrder": "New Order",
-    "city.newOrderDesc":
-      "When a customer places a new order, it initially appears here. The order has not appeared at the restaurant yet.",
-    "city.processing": "Processing",
-    "city.processingDesc":
-      "Orders that have not yet been delivered to customers. They may be being prepared, ready at the restaurant, or with the driver on the way to the customer.",
-    "city.complete": "Complete",
-    "city.completeDesc":
-      "Orders that have been successfully delivered to customers.",
-    "city.cancelled": "Cancelled",
-    "city.cancelledDesc":
-      "All cancelled orders. The cancellation reason is displayed beside each order.",
-    "city.approved": "Approved",
-    "city.approvedDesc":
-      "Approved orders. For more about handling receipts, see the OrdersChat explanation.",
-    "city.ordersChat": "OrdersChat",
-    "city.ordersChatDesc":
-      "This section is related to Logistics and Support chat. If you encounter an issue and leave the order, you can return to the Logistics chat from the dashboard.",
-    "city.ordersChatActive": "Active",
-    "city.ordersChatActiveDesc": "If the message was sent recently.",
-    "city.ordersChatArchive": "Archive",
-    "city.ordersChatArchiveDesc": "If several minutes have passed.",
-    "city.whatsapp": "WhatsApp",
-    "city.whatsappDesc":
-      "The WhatsApp section for restaurant groups, used for communication through them.",
-    "city.userSearch": "User Search",
-    "city.userSearchDesc":
-      "Search for customers by phone number or name; the system displays the customer's information.",
-    "city.restaurant": "Restaurant",
-    "city.restaurantDesc":
-      "The restaurant dashboards section, including All Rest to view all restaurants of the selected city.",
-    "city.allRest": "All Rest",
-    "city.allRestDesc":
-      "Use All Rest to view all restaurants belonging to the selected city. When you select a restaurant, you can view its information.",
-    "city.deliveryPrices": "Delivery Prices",
-    "city.deliveryPricesDesc": "Restaurant delivery pricing information.",
-    "city.menuEditing": "Menu Editing",
-    "city.menuEditingDesc":
-      "Information related to modifying restaurant menus.",
-    "city.restState": "Rest State",
-    "city.restStateDesc":
-      "Displays the restaurant's current status in the application.",
-    "city.stateOpen": "Open",
-    "city.stateClosed": "Closed",
-    "city.stateBusy": "Busy",
-    "city.finance": "Finance & Reports",
-    "city.financeDesc": "Contains approvals uploaded for customers.",
-    "city.moneyApprove": "Money Approve",
-    "city.moneyApproveDesc":
-      "Customer compensation or refunds credited to the application wallet.",
-    "city.moneyCredit": "Money Credit",
-    "city.moneyCreditDesc":
-      "Customer compensation credited to an external wallet or payment service, such as InstaPay or Vodafone Cash.",
-    "city.oldOrders": "Searching for old orders",
-    "city.restSearch": "Searching for orders from a specific restaurant",
-
     "city.hero":
       "Learn how to use the City Dashboard: orders, chat, user search, restaurants, and financial reports.",
+    "city.intro":
+      "First, enter the city whose data you want to view, and the city's dashboard will appear as shown.",
+
+    "city.orders": "Orders",
+    "city.ordersDesc": "This contains all orders in the city, with 5 tabs.",
+    "city.newOrder": "New Order",
+    "city.newOrderDesc":
+      "When a customer places a new order, it initially appears here and has not yet appeared at the restaurant.",
+    "city.processing": "Processing",
+    "city.processingDesc":
+      "Orders that have not yet reached the customer — whether being prepared, ready at the restaurant, or with the driver on the way to the customer.",
+    "city.complete": "Complete",
+    "city.completeDesc": "Orders that have been delivered to the customer.",
+    "city.cancelled": "Cancelled",
+    "city.cancelledDesc":
+      "All cancelled orders, with the cancellation reason shown beside each order.",
+    "city.approved": "Approved",
+    "city.approvedDesc":
+      "Orders that were accepted by the system and reached the restaurant, but the restaurant hasn't started preparing them yet. To learn how to handle the receipt, click the button below and choose OrdersChat.",
+    "city.approvedLink": "Go to OrdersChat explanation",
+
+    "city.restSearch": "Searching for orders from a specific restaurant",
     "city.restSearchDesc":
-      "If you need to view a specific restaurant's orders, follow these steps.",
+      "If you need to search for a specific restaurant's orders, follow these steps:",
     "city.restSearchStep1": "Click All",
-    "city.restSearchStep2": "The restaurants list will appear",
-    "city.restSearchStep3": "Search by the restaurant name",
-    "city.restSearchStep4": "Select the restaurant",
-    "city.restSearchStep5": "Its orders will be displayed",
+    "city.restSearchStep2": "All restaurants will appear",
+    "city.restSearchStep3": "Start typing the restaurant name",
+    "city.restSearchStep4": "When you select the restaurant",
+    "city.restSearchStep5": "Only its orders will be displayed",
+
+    "city.oldOrders": "Searching for an old order on a different day",
     "city.oldOrdersDesc":
-      "Steps to search for an old order from a different day will be added soon with screenshots.",
+      "If you need to search for an old order on a different day, follow these steps:",
+    "city.oldOrdersStep1":
+      "Click the Search icon; it will take you to another page.",
+    "city.oldOrdersStep2": "Then click the Filter icon.",
+    "city.oldOrdersStep3": "A Calendar will appear; select the day you want.",
+    "city.oldOrdersStep4": "Click the Download button.",
+    "city.oldOrdersStep5": "That day's orders will be displayed.",
+    "city.oldOrdersNote":
+      "Don't forget that old orders are always in Complete and Cancelled. If there's a task from a previous day, you'll find it in Processing.",
+
+    "city.ordersChat": "OrdersChat",
+    "city.ordersChatDesc":
+      "This is related to Logistics and Support chat. If there is an issue and you leave the order, you can return to the Logistics chat from the dashboard. You'll find it in the Archive if several minutes have passed, or in Active if you just sent it.",
+    "city.ordersChatActive": "Active",
+    "city.ordersChatActiveDesc": "If the message was just sent recently.",
+    "city.ordersChatArchive": "Archive",
+    "city.ordersChatArchiveDesc": "If several minutes have passed.",
+
+    "city.whatsapp": "WhatsApp",
+    "city.whatsappDesc": "This is the WhatsApp used for restaurant groups.",
+
+    "city.userSearch": "User Search",
+    "city.userSearchDesc":
+      "Search by phone number or name, and the customer's information will appear.",
     "city.userSearchPlaceholder": "Phone number or customer name",
     "city.userSearchBtn": "Search",
     "city.userSearchNote":
       "The system will display the customer's information after searching.",
-    
-    
+
+    "city.restaurant": "Restaurant",
+    "city.restaurantDesc":
+      "This contains all restaurant dashboards. What matters here is All Rest.",
+    "city.allRest": "All Rest",
+    "city.allRestDesc":
+      "If you want to view all restaurants in the city, go to All Rest. To see any data for a restaurant, select it.",
+    "city.deliveryPrices": "Delivery Prices",
+    "city.deliveryPricesDesc": "The restaurant's delivery pricing.",
+    "city.menuEditing": "Menu Editing",
+    "city.menuEditingDesc": "Editing the restaurant's menu.",
+    "city.restState": "Rest State",
+    "city.restStateDesc":
+      "Here you'll find restaurants that are Open, Closed, or Busy, so you can follow up on the restaurant's status in the application.",
+    "city.stateOpen": "Open",
+    "city.stateClosed": "Closed",
+    "city.stateBusy": "Busy",
+
+    "city.finance": "Finance & Reports",
+    "city.financeDesc": "These are the approvals uploaded for customers.",
+    "city.moneyApprove": "Money Approve",
+    "city.moneyApproveDesc":
+      "Compensation or refund credited to the application wallet.",
+    "city.moneyCredit": "Money Credit",
+    "city.moneyCreditDesc":
+      "Compensation credited to an external wallet such as InstaPay or Vodafone Cash.",
+
+    // Image captions — city dashboard
+    "city.imgOverview": "City dashboard after entering",
+    "city.imgNewOrder": "New Order tab",
+    "city.imgProcessing": "Processing tab",
+    "city.imgComplete": "Complete tab",
+    "city.imgCancelled": "Cancelled tab",
+    "city.imgApproved": "Approved tab",
+    "city.imgAllList": "Restaurants list after clicking All",
+    "city.imgRestOrders": "A specific restaurant's orders after selecting it",
+    "city.imgOldSearchIcon": "Search icon for old-order search",
+    "city.imgOldSearchPage": "Search page after clicking, and the Filter icon",
+    "city.imgOldCalendar": "Calendar to pick a day",
+    "city.imgOldDownload": "Download button and the day's orders",
+    "city.imgOrdersChat": "OrdersChat — Active and Archive",
+    "city.imgWhatsapp": "WhatsApp restaurant groups",
+    "city.imgUserSearch": "User Search result",
+    "city.imgAllRest": "All Rest list",
+    "city.imgRestData": "Restaurant data (Delivery Prices / Menu Editing)",
+    "city.imgRestState": "Restaurant states (Open / Closed / Busy)",
+    "city.imgFinance": "Finance & Reports — Money Approve vs Money Credit",
+    // ================= SUPPORT DASHBOARD =================
     "support.title": "Support Dashboard",
     "support.intro":
       "When you first enter the Support Dashboard, some comments or updates may appear. You must mark them as read before accessing your dashboard.",
@@ -403,6 +473,7 @@ export const translations = {
     "support.livePlaceholderDesc":
       "A detailed explanation of the live chat dashboard will be added soon.",
 
+    // ================= CUSTOMER CASES =================
     "cases.title": "Special Customer Cases",
     "cases.intro":
       "This section explains special cases and how to handle them.",
@@ -410,6 +481,7 @@ export const translations = {
     "cases.placeholderDesc":
       "The cases have not been provided yet. They will be added here soon.",
 
+    // ================= SUGGESTIONS =================
     "suggestions.title": "Have an idea or suggestion?",
     "suggestions.intro": "Share your idea or suggestion to improve the work.",
     "suggestions.name": "Employee name",

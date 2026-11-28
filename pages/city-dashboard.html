@@ -30,9 +30,21 @@
             <div class="learning-progress" data-progress></div>
         </header>
 
-        <!-- Intro -->
+        <!-- Intro + first screenshot -->
         <section class="guide-section">
             <p data-i18n="city.intro"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/1.png" alt="City dashboard overview" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/1.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgOverview"></span>
+                    <span class="badge badge--muted">1.png</span>
+                </figcaption>
+            </figure>
         </section>
 
         <!-- ===================== 1. ORDERS ===================== -->
@@ -40,6 +52,7 @@
             <h2 class="guide-section__title" data-i18n="city.orders"></h2>
             <p data-i18n="city.ordersDesc"></p>
 
+            <!-- Tabs -->
             <div class="tabs" role="tablist" data-tabs="orders">
                 <button class="tab active" role="tab" data-tab="newOrder" data-i18n="city.newOrder"></button>
                 <button class="tab" role="tab" data-tab="processing" data-i18n="city.processing"></button>
@@ -48,25 +61,93 @@
                 <button class="tab" role="tab" data-tab="approved" data-i18n="city.approved"></button>
             </div>
 
+            <!-- Panels -->
             <div class="order-panel" data-tab-panel="newOrder">
                 <h4 data-i18n="city.newOrder"></h4>
                 <p data-i18n="city.newOrderDesc"></p>
+                <figure class="shot">
+                    <img class="shot__img" src="../assets/images/city-dashboard/2.png" alt="New Order tab" />
+                    <div class="shot__placeholder" hidden>
+                        <div><strong
+                                data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/2.png</span>
+                        </div>
+                    </div>
+                    <figcaption class="shot__caption">
+                        <span data-i18n="city.imgNewOrder"></span>
+                        <span class="badge badge--muted">2.png</span>
+                    </figcaption>
+                </figure>
             </div>
+
             <div class="order-panel" data-tab-panel="processing" hidden>
                 <h4 data-i18n="city.processing"></h4>
                 <p data-i18n="city.processingDesc"></p>
+                <figure class="shot">
+                    <img class="shot__img" src="../assets/images/city-dashboard/3.png" alt="Processing tab" />
+                    <div class="shot__placeholder" hidden>
+                        <div><strong
+                                data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/3.png</span>
+                        </div>
+                    </div>
+                    <figcaption class="shot__caption">
+                        <span data-i18n="city.imgProcessing"></span>
+                        <span class="badge badge--muted">3.png</span>
+                    </figcaption>
+                </figure>
             </div>
+
             <div class="order-panel" data-tab-panel="complete" hidden>
                 <h4 data-i18n="city.complete"></h4>
                 <p data-i18n="city.completeDesc"></p>
+                <figure class="shot">
+                    <img class="shot__img" src="../assets/images/city-dashboard/4.png" alt="Complete tab" />
+                    <div class="shot__placeholder" hidden>
+                        <div><strong
+                                data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/4.png</span>
+                        </div>
+                    </div>
+                    <figcaption class="shot__caption">
+                        <span data-i18n="city.imgComplete"></span>
+                        <span class="badge badge--muted">4.png</span>
+                    </figcaption>
+                </figure>
             </div>
+
             <div class="order-panel" data-tab-panel="cancelled" hidden>
                 <h4 data-i18n="city.cancelled"></h4>
                 <p data-i18n="city.cancelledDesc"></p>
+                <figure class="shot">
+                    <img class="shot__img" src="../assets/images/city-dashboard/5.png" alt="Cancelled tab" />
+                    <div class="shot__placeholder" hidden>
+                        <div><strong
+                                data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/5.png</span>
+                        </div>
+                    </div>
+                    <figcaption class="shot__caption">
+                        <span data-i18n="city.imgCancelled"></span>
+                        <span class="badge badge--muted">5.png</span>
+                    </figcaption>
+                </figure>
             </div>
+
             <div class="order-panel" data-tab-panel="approved" hidden>
                 <h4 data-i18n="city.approved"></h4>
                 <p data-i18n="city.approvedDesc"></p>
+                <p>
+                    <a href="#orderschat" class="btn btn--soft" data-i18n="city.approvedLink"></a>
+                </p>
+                <figure class="shot">
+                    <img class="shot__img" src="../assets/images/city-dashboard/6.png" alt="Approved tab" />
+                    <div class="shot__placeholder" hidden>
+                        <div><strong
+                                data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/6.png</span>
+                        </div>
+                    </div>
+                    <figcaption class="shot__caption">
+                        <span data-i18n="city.imgApproved"></span>
+                        <span class="badge badge--muted">6.png</span>
+                    </figcaption>
+                </figure>
             </div>
         </section>
 
@@ -78,35 +159,137 @@
             <div class="flow">
                 <div class="flow__item">
                     <div class="flow__num">1</div>
-                    <div class="flow__text"><span data-i18n="city.restSearchStep1"></span></div>
+                    <div class="flow__text" data-i18n="city.restSearchStep1"></div>
                 </div>
                 <div class="flow__item">
                     <div class="flow__num">2</div>
-                    <div class="flow__text"><span data-i18n="city.restSearchStep2"></span></div>
+                    <div class="flow__text" data-i18n="city.restSearchStep2"></div>
                 </div>
                 <div class="flow__item">
                     <div class="flow__num">3</div>
-                    <div class="flow__text"><span data-i18n="city.restSearchStep3"></span></div>
+                    <div class="flow__text" data-i18n="city.restSearchStep3"></div>
                 </div>
                 <div class="flow__item">
                     <div class="flow__num">4</div>
-                    <div class="flow__text"><span data-i18n="city.restSearchStep4"></span></div>
+                    <div class="flow__text" data-i18n="city.restSearchStep4"></div>
                 </div>
                 <div class="flow__item">
                     <div class="flow__num">5</div>
-                    <div class="flow__text"><span data-i18n="city.restSearchStep5"></span></div>
+                    <div class="flow__text" data-i18n="city.restSearchStep5"></div>
                 </div>
             </div>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/7.png" alt="All restaurants list" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/7.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgAllList"></span>
+                    <span class="badge badge--muted">7.png</span>
+                </figcaption>
+            </figure>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/8.png" alt="Selected restaurant orders" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/8.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgRestOrders"></span>
+                    <span class="badge badge--muted">8.png</span>
+                </figcaption>
+            </figure>
         </section>
 
-        <!-- ============= Old orders (placeholder) ============= -->
+        <!-- ============= Old orders (full tutorial) ============= -->
         <section class="guide-section" id="old-orders">
             <h2 class="guide-section__title" data-i18n="city.oldOrders"></h2>
-            <div class="alert alert--info">
-                <div class="alert__icon">⏳</div>
+            <p data-i18n="city.oldOrdersDesc"></p>
+
+            <div class="flow">
+                <div class="flow__item">
+                    <div class="flow__num">1</div>
+                    <div class="flow__text" data-i18n="city.oldOrdersStep1"></div>
+                </div>
+                <div class="flow__item">
+                    <div class="flow__num">2</div>
+                    <div class="flow__text" data-i18n="city.oldOrdersStep2"></div>
+                </div>
+                <div class="flow__item">
+                    <div class="flow__num">3</div>
+                    <div class="flow__text" data-i18n="city.oldOrdersStep3"></div>
+                </div>
+                <div class="flow__item">
+                    <div class="flow__num">4</div>
+                    <div class="flow__text" data-i18n="city.oldOrdersStep4"></div>
+                </div>
+                <div class="flow__item">
+                    <div class="flow__num">5</div>
+                    <div class="flow__text" data-i18n="city.oldOrdersStep5"></div>
+                </div>
+            </div>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/9.png" alt="Search icon" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/9.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgOldSearchIcon"></span>
+                    <span class="badge badge--muted">9.png</span>
+                </figcaption>
+            </figure>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/10.png"
+                    alt="Search page with filter icon" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/10.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgOldSearchPage"></span>
+                    <span class="badge badge--muted">10.png</span>
+                </figcaption>
+            </figure>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/11.png" alt="Calendar to pick a day" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/11.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgOldCalendar"></span>
+                    <span class="badge badge--muted">11.png</span>
+                </figcaption>
+            </figure>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/12.png"
+                    alt="Download button and day's orders" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/12.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgOldDownload"></span>
+                    <span class="badge badge--muted">12.png</span>
+                </figcaption>
+            </figure>
+
+            <div class="alert alert--warning" role="alert">
+                <div class="alert__icon">⚠️</div>
                 <div>
-                    <div class="alert__title" data-i18n="common.comingSoon"></div>
-                    <p style="margin:0" data-i18n="city.oldOrdersDesc"></p>
+                    <div class="alert__title" data-i18n="common.important"></div>
+                    <p style="margin:0" data-i18n="city.oldOrdersNote"></p>
                 </div>
             </div>
         </section>
@@ -126,12 +309,39 @@
                     <p class="compare__text" data-i18n="city.ordersChatArchiveDesc"></p>
                 </div>
             </div>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/13.png"
+                    alt="OrdersChat Active vs Archive" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/13.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgOrdersChat"></span>
+                    <span class="badge badge--muted">13.png</span>
+                </figcaption>
+            </figure>
         </section>
 
         <!-- ===================== 3. WHATSAPP ===================== -->
         <section class="guide-section" id="whatsapp">
             <h2 class="guide-section__title" data-i18n="city.whatsapp"></h2>
             <p data-i18n="city.whatsappDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/14.png" alt="WhatsApp restaurant groups" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/14.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgWhatsapp"></span>
+                    <span class="badge badge--muted">14.png</span>
+                </figcaption>
+            </figure>
         </section>
 
         <!-- ===================== 4. USER SEARCH ===================== -->
@@ -144,7 +354,19 @@
                     placeholder="رقم الموبايل أو الاسم" />
                 <button class="btn" type="button" data-i18n="city.userSearchBtn"></button>
             </div>
-            <p class="text-muted" style="font-size:.85rem;margin-top:8px" data-i18n="city.userSearchNote"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/15.png" alt="User Search result" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/15.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgUserSearch"></span>
+                    <span class="badge badge--muted">15.png</span>
+                </figcaption>
+            </figure>
         </section>
 
         <!-- ===================== 5. RESTAURANT ===================== -->
@@ -154,6 +376,19 @@
 
             <h3 style="font-size:1.05rem;margin-top:var(--sp-4)" data-i18n="city.allRest"></h3>
             <p data-i18n="city.allRestDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/16.png" alt="All Rest list" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/16.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgAllRest"></span>
+                    <span class="badge badge--muted">16.png</span>
+                </figcaption>
+            </figure>
 
             <div class="feature-grid">
                 <div class="card">
@@ -174,6 +409,32 @@
                     </div>
                 </div>
             </div>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/17.png" alt="Restaurant data" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/17.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgRestData"></span>
+                    <span class="badge badge--muted">17.png</span>
+                </figcaption>
+            </figure>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/18.png" alt="Rest states" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/18.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgRestState"></span>
+                    <span class="badge badge--muted">18.png</span>
+                </figcaption>
+            </figure>
         </section>
 
         <!-- ===================== 6. FINANCE & REPORTS ===================== -->
@@ -191,6 +452,19 @@
                     <p class="card__text" data-i18n="city.moneyCreditDesc"></p>
                 </div>
             </div>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/city-dashboard/19.png" alt="Finance & Reports" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/city-dashboard/19.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="city.imgFinance"></span>
+                    <span class="badge badge--muted">19.png</span>
+                </figcaption>
+            </figure>
         </section>
 
         <!-- Prev / Next -->
@@ -203,6 +477,12 @@
             </a>
         </nav>
 
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+        <button class="icon-btn lightbox__close" data-action="close-lightbox" aria-label="Close">✕</button>
+        <img id="lightbox-img" alt="" />
     </div>
 
     <script type="module" src="../js/main.js"></script>
