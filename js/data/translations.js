@@ -184,39 +184,79 @@ export const translations = {
     "city.imgFinance": "Finance & Reports — Money Approve vs Money Credit",
     // ================= SUPPORT DASHBOARD =================
     "support.title": "داش الدعم",
+    "support.hero":
+      "اتعلم إزاي تستخدم داش الدعم: الكومنتس، التحديثات، الشيفتات، Shift Swap، والـ KPI.",
     "support.intro":
-      "أول ما تدخل داش الدعم، ممكن تظهر لك بعض التعليقات أو التحديثات. لازم تعلمها كمقروءة قبل الدخول للداشبورد.",
+      "بعد الدخول على داش الدعم، ممكن يظهرلك في الأول شوية كومنتس بسيطة، لازم تعملها Seen أو Mark as Read عشان تقدر تدخل على الداش بتاعتك.",
+
     "support.new": "New",
     "support.newDesc":
-      "تعليقات جديدة أضافها فريق الجودة على شاتاتك. تساعدك تفهم أخطاءك وتتجنبها.",
+      "بيظهر فيه كل الكومنتس الجديدة اللي على شاتاتك اللي تيم الكوالتي بيعملها لك عشان متغلطش الغلطة دي مرة تانية. لما تلاقي كومنت، كل اللي عليك تعمله Mark as Read وخلاص.",
+    "support.commentFrom": "من تيم الكوالتي",
+    "support.commentSample":
+      "مثال: راجع طريقة ردك على العميل في المحادثة الأخيرة، كان لازم تتأكد من رقم الأوردر الأول.",
+    "support.markRead": "Mark as Read",
+
     "support.revised": "Revised",
     "support.revisedDesc":
-      "التعليقات اللي كانت في New واتعلمت كمقروءة. تقدر ترجع لها أي وقت.",
+      "فيها كل الكومنتس اللي شوفتها في New وعملتها Read، وموجودة عشان تقدر تراجع أخطاءك في أي وقت.",
+
     "support.updates": "Updates",
     "support.updatesDesc":
-      "تحديثات السيستم. لازم تعلمها كمُشاهدة قبل الدخول للداشبورد عند الحاجة.",
+      "بيظهر فيه أي أبديت في السيستم، وبرضو بتعملها Seen عشان تقدر تدخل على الداش بتاعتك.",
+
     "support.schedule": "Schedule",
     "support.scheduleDesc":
-      "بيانات الشيفتات والاستراحات وأيام الراحة وخاصية Shift Swap.",
-    "support.markRead": "Mark as Read",
+      "بينزل فيه كل مواعيد شيفتاتك والبريك بتاعك وأيام الإجازة، وتقدر تعمل شيفت سواب مع أي حد.",
+
     "support.shiftSwap": "Shift Swap",
+    "support.shiftSwapIntro": "عشان تعمل سواب، الموضوع سهل — اتبع الخطوات دي:",
     "support.swapStep1": "اضغط على Shift Swap",
-    "support.swapStep2": "هتفتح صفحة SWAP، اضغط New Swap",
+    "support.swapStep1Desc": "من صفحة الـ Schedule.",
+    "support.swapStep2": "ادخل على صفحة SWAP واضغط New Swap",
+    "support.swapStep2Desc": "أول ما تخش الصفحة، هتلاقي زرار New Swap.",
     "support.swapStep3": "اختار اليوم اللي عايز تبدله",
-    "support.swapStep4":
-      "اختار الموظف من Swap With، هيظهر لك قائمة موظفي الشركة",
-    "support.swapStep5": "اكتب سبب تبديل الشيفت",
+    "support.swapStep3Desc": "أول اختيار في الفورم هو تحديد اليوم.",
+    "support.swapStep4": "اختار اليوزر من Swap With",
+    "support.swapStep4Desc":
+      "هتلاقي يوزرات الشركة كلها، وكل اللي عليك تختار اليوزر اللي هتبدل معاه.",
+    "support.swapStep5": "اكتب سبب التبديل",
+    "support.swapStep5Desc":
+      "بعد ما تختار اليوم واليوزر، اكتب سبب تبديل الشيفت.",
     "support.swapStep6": "اضغط Send Request",
-    "support.swapNotes":
-      "بعد إرسال الطلب: كلم زميلك واتفقوا على التبديل، وأكمل التبديل فقط بعد موافقة الموظف الآخر، وبلغ Ms. Bousi فورًا بعد اعتماد التبديل.",
+    "support.swapStep6Desc": "كدا الطلب اتبعت خلاص.",
+
+    "support.swapNote1": "متنساش تروح تتفق مع زميلك بالتبديل.",
+    "support.swapNote2": "اعمل سواب بس لما زميلك يوافق.",
+    "support.swapNote3": "بعدها روح بلّغ مس بوسي علطول.",
+
+    "support.kpiTitle": "KPI",
     "support.kpi":
-      "بعد الخطوات السابقة، تقدر تدخل KPI Dashboard بالضغط على Continue.",
-    "support.status": "حالة Offline / Live",
+      "دا تقييمك الشهري، بتشوف فيه نسبة الـ KPI يوم بيوم. والشاطر يحقق التارجت بقى. ابدأ بقى وقابلني.",
+    "support.kpiContinue":
+      "دوس Continue عشان تخش على الداش بتاعتك، وهتبقى بالشكل اللي في الصورة اللي تحت.",
+
+    "support.status": "Offline / Live",
+    "support.statusDesc":
+      "دي الداش بتاعتك. بمجرد ما تدوس على Offline وتخليها Live، أنت ساعتها بتدخل في عالم الشات المباشر.",
     "support.liveWarning":
-      "أول ما تغير حالتك لـ Live، بتدخل بيئة الشات المباشر. تأكد إنك جاهز قبل التفعيل.",
+      "أول ما تحوّل حالتك من Offline لـ Live، بتدخل بيئة الشات المباشر. تأكد إنك جاهز قبل التفعيل، لأنك مش هتقدر تخرج منها غير في نهاية الشيفت.",
+
     "support.livePlaceholder": "Understanding Your Live Chat Dashboard",
     "support.livePlaceholderDesc":
-      "سيتم إضافة شرح مفصل للوحة الشات المباشر قريبًا.",
+      "هنا هنشرحلك داشبورد الشات اللي بيدخلك عليه. الشرح التفصيلي هيتم إضافته قريبًا.",
+
+    // Image captions — support dashboard
+    "support.imgIntro": "شاشة الكومنتس الأولية قبل الدخول للداش",
+    "support.imgNew": "تاب New",
+    "support.imgRevised": "تاب Revised",
+    "support.imgUpdates": "تاب Updates",
+    "support.imgSchedule": "تاب Schedule",
+    "support.imgSwapPage": "صفحة SWAP بعد فتحها",
+    "support.imgSwapForm": "فورم New Swap (اليوم + Swap With + السبب)",
+    "support.imgSwapSend": "زر Send Request",
+    "support.imgKpi": "KPI Dashboard — التقييم الشهري يوم بيوم",
+    "support.imgDashboard": "الداش بتاعتك بعد Continue (Offline / Live)",
 
     // ================= CUSTOMER CASES =================
     "cases.title": "الحالات الخاصة بالعملاء",
@@ -325,7 +365,6 @@ export const translations = {
     "openSystem.reminder":
       "Do not forget to click START SHIFT as soon as you start your shift.",
 
-    // ================= CITY DASHBOARD =================
     // ================= CITY DASHBOARD =================
     "city.title": "City Dashboard",
     "city.hero":
@@ -437,41 +476,86 @@ export const translations = {
     "city.imgRestData": "Restaurant data (Delivery Prices / Menu Editing)",
     "city.imgRestState": "Restaurant states (Open / Closed / Busy)",
     "city.imgFinance": "Finance & Reports — Money Approve vs Money Credit",
+
     // ================= SUPPORT DASHBOARD =================
     "support.title": "Support Dashboard",
+    "support.hero":
+      "Learn how to use the Support Dashboard: comments, updates, schedules, Shift Swap, and KPI.",
     "support.intro":
-      "When you first enter the Support Dashboard, some comments or updates may appear. You must mark them as read before accessing your dashboard.",
+      "After entering the Support Dashboard, a few comments may appear first. You must mark them as Seen or Mark as Read before you can access your dashboard.",
+
     "support.new": "New",
     "support.newDesc":
-      "New comments added to your chats by the Quality Team. They help you understand your mistakes and avoid repeating them.",
+      "Shows all new comments added to your chats by the Quality Team, so you don't repeat the mistake. When a comment arrives, all you have to do is Mark as Read.",
+    "support.commentFrom": "From the Quality Team",
+    "support.commentSample":
+      "Example: Review how you replied to the customer in the last conversation; you should have confirmed the order number first.",
+    "support.markRead": "Mark as Read",
+
     "support.revised": "Revised",
     "support.revisedDesc":
-      "Comments that were previously in New and marked as read. You can revisit them at any time.",
+      "Contains all comments you saw in New and marked as Read, kept so you can review your mistakes at any time.",
+
     "support.updates": "Updates",
     "support.updatesDesc":
-      "System updates. You must mark them as seen before accessing the dashboard when required.",
+      "Shows any system updates. You also mark them as Seen before you can access your dashboard.",
+
     "support.schedule": "Schedule",
     "support.scheduleDesc":
-      "Shift schedules, breaks, days off, and the Shift Swap feature.",
-    "support.markRead": "Mark as Read",
+      "Shows all your shift times, breaks, and days off. You can also request a Shift Swap with anyone.",
+
     "support.shiftSwap": "Shift Swap",
+    "support.shiftSwapIntro": "Doing a swap is easy — follow these steps:",
     "support.swapStep1": "Click Shift Swap",
-    "support.swapStep2": "The SWAP page opens. Click New Swap",
+    "support.swapStep1Desc": "From the Schedule page.",
+    "support.swapStep2": "Open the SWAP page and click New Swap",
+    "support.swapStep2Desc":
+      "As soon as you open the page, you'll find the New Swap button.",
     "support.swapStep3": "Select the day you want to exchange",
-    "support.swapStep4":
-      "Choose the employee from Swap With — a list of company employees will appear",
-    "support.swapStep5": "Write the reason for the shift exchange",
+    "support.swapStep3Desc": "The first field in the form is the day.",
+    "support.swapStep4": "Choose the user from Swap With",
+    "support.swapStep4Desc":
+      "You'll see all company users — just select the user you want to swap with.",
+    "support.swapStep5": "Write the reason for the swap",
+    "support.swapStep5Desc":
+      "After choosing the day and the user, write the reason for the shift exchange.",
     "support.swapStep6": "Click Send Request",
-    "support.swapNotes":
-      "After submitting the request: contact your colleague and agree on the shift exchange, complete the swap only after the other employee approves, and inform Ms. Bousi immediately after the swap is approved.",
+    "support.swapStep6Desc": "The request is now sent.",
+
+    "support.swapNote1":
+      "Don't forget to contact your colleague and agree on the swap.",
+    "support.swapNote2":
+      "Only complete the swap after your colleague approves.",
+    "support.swapNote3": "Then inform Ms. Bousi immediately.",
+
+    "support.kpiTitle": "KPI",
     "support.kpi":
-      "After the previous steps, you can access your KPI Dashboard by clicking Continue.",
-    "support.status": "Offline / Live status",
+      "This is your monthly evaluation — you can see your KPI percentage day by day. Hit the target and we'll see you!",
+    "support.kpiContinue":
+      "Click Continue to enter your dashboard — it will look like the screenshot below.",
+
+    "support.status": "Offline / Live",
+    "support.statusDesc":
+      "This is your dashboard. As soon as you switch from Offline to Live, you enter the live chat world.",
     "support.liveWarning":
-      "Once you switch your status to Live, you enter the live chat working environment. Make sure you are ready before activating it.",
+      "As soon as you switch from Offline to Live, you enter the live chat environment. Make sure you're ready before activating it — you won't be able to leave until your shift ends.",
+
     "support.livePlaceholder": "Understanding Your Live Chat Dashboard",
     "support.livePlaceholderDesc":
-      "A detailed explanation of the live chat dashboard will be added soon.",
+      "Here we'll explain the chat dashboard you'll enter. A detailed explanation will be added soon.",
+
+    // Image captions — support dashboard
+    "support.imgIntro":
+      "Initial comments screen before accessing the dashboard",
+    "support.imgNew": "New tab",
+    "support.imgRevised": "Revised tab",
+    "support.imgUpdates": "Updates tab",
+    "support.imgSchedule": "Schedule tab",
+    "support.imgSwapPage": "SWAP page after opening",
+    "support.imgSwapForm": "New Swap form (day + Swap With + reason)",
+    "support.imgSwapSend": "Send Request button",
+    "support.imgKpi": "KPI Dashboard — monthly evaluation day by day",
+    "support.imgDashboard": "Your dashboard after Continue (Offline / Live)",
 
     // ================= CUSTOMER CASES =================
     "cases.title": "Special Customer Cases",

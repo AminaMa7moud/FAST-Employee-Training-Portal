@@ -4,18 +4,321 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Support Dashboard — FAST</title>
+    <title>داش الدعم — FAST</title>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/pages/system-guide.css" />
     <link rel="stylesheet" href="../css/pages/support-dashboard.css" />
 </head>
 
 <body data-base="../" data-page-id="support-dashboard">
+
     <div class="page">
-        <h1 class="page-title" data-i18n="support.title"></h1>
-        <p class="text-muted">Phase 2 will build this page.</p>
+
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../index.html" data-i18n="nav.home"></a>
+            <span class="sep">/</span>
+            <a href="system-guide.html" data-i18n="nav.systemGuide"></a>
+            <span class="sep">/</span>
+            <span data-i18n="support.title"></span>
+        </nav>
+
+        <!-- Hero -->
+        <header class="guide-hero">
+            <h1 class="guide-hero__title" data-i18n="support.title"></h1>
+            <p class="guide-hero__text" data-i18n="support.hero"></p>
+            <div class="learning-progress" data-progress></div>
+        </header>
+
+        <!-- Intro + first screenshot -->
+        <section class="guide-section">
+            <p data-i18n="support.intro"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/1.png"
+                    alt="Initial comments before accessing dashboard" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/1.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="support.imgIntro"></span>
+                    <span class="badge badge--muted">1.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== 1. NEW ===================== -->
+        <section class="guide-section" id="new">
+            <h2 class="guide-section__title" data-i18n="support.new"></h2>
+            <p data-i18n="support.newDesc"></p>
+
+            <div class="comment-card">
+                <div class="comment-card__meta">
+                    <span data-i18n="support.commentFrom"></span>
+                    <span class="badge">New</span>
+                </div>
+                <div class="comment-card__body" data-i18n="support.commentSample"></div>
+                <button class="btn btn--soft" type="button" data-i18n="support.markRead"></button>
+            </div>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/2.png" alt="New tab" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/2.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="support.imgNew"></span>
+                    <span class="badge badge--muted">2.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== 2. REVISED ===================== -->
+        <section class="guide-section" id="revised">
+            <h2 class="guide-section__title" data-i18n="support.revised"></h2>
+            <p data-i18n="support.revisedDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/3.png" alt="Revised tab" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/3.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="support.imgRevised"></span>
+                    <span class="badge badge--muted">3.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== 3. UPDATES ===================== -->
+        <section class="guide-section" id="updates">
+            <h2 class="guide-section__title" data-i18n="support.updates"></h2>
+            <p data-i18n="support.updatesDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/4.png" alt="Updates tab" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/4.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="support.imgUpdates"></span>
+                    <span class="badge badge--muted">4.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== 4. SCHEDULE ===================== -->
+        <section class="guide-section" id="schedule">
+            <h2 class="guide-section__title" data-i18n="support.schedule"></h2>
+            <p data-i18n="support.scheduleDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/5.png" alt="Schedule tab" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/5.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="support.imgSchedule"></span>
+                    <span class="badge badge--muted">5.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== SHIFT SWAP ===================== -->
+        <section class="guide-section" id="shift-swap">
+            <h2 class="guide-section__title" data-i18n="support.shiftSwap"></h2>
+            <p data-i18n="support.shiftSwapIntro"></p>
+
+            <!-- Steps -->
+            <ol class="steps">
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="support.swapStep1"></h4>
+                        <p data-i18n="support.swapStep1Desc"></p>
+                    </div>
+                </li>
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="support.swapStep2"></h4>
+                        <p data-i18n="support.swapStep2Desc"></p>
+                    </div>
+                </li>
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="support.swapStep3"></h4>
+                        <p data-i18n="support.swapStep3Desc"></p>
+                    </div>
+                </li>
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="support.swapStep4"></h4>
+                        <p data-i18n="support.swapStep4Desc"></p>
+                    </div>
+                </li>
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="support.swapStep5"></h4>
+                        <p data-i18n="support.swapStep5Desc"></p>
+                    </div>
+                </li>
+                <li class="step">
+                    <div class="step__num" aria-hidden="true"></div>
+                    <div class="step__body">
+                        <h4 data-i18n="support.swapStep6"></h4>
+                        <p data-i18n="support.swapStep6Desc"></p>
+                    </div>
+                </li>
+            </ol>
+
+            <!-- Screenshots -->
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/6.png" alt="SWAP page" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/6.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="support.imgSwapPage"></span>
+                    <span class="badge badge--muted">6.png</span>
+                </figcaption>
+            </figure>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/7.png" alt="New Swap form" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/7.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="support.imgSwapForm"></span>
+                    <span class="badge badge--muted">7.png</span>
+                </figcaption>
+            </figure>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/8.png" alt="Send Request button" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/8.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="support.imgSwapSend"></span>
+                    <span class="badge badge--muted">8.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- Notes -->
+            <div class="swap-notes">
+                <div class="swap-notes__title" data-i18n="common.important"></div>
+                <ul>
+                    <li data-i18n="support.swapNote1"></li>
+                    <li data-i18n="support.swapNote2"></li>
+                    <li data-i18n="support.swapNote3"></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===================== KPI ===================== -->
+        <section class="guide-section" id="kpi">
+            <h2 class="guide-section__title" data-i18n="support.kpiTitle"></h2>
+            <p data-i18n="support.kpi"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/9.png" alt="KPI Dashboard" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/9.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="support.imgKpi"></span>
+                    <span class="badge badge--muted">9.png</span>
+                </figcaption>
+            </figure>
+
+            <p data-i18n="support.kpiContinue"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/10.png"
+                    alt="Your dashboard with Offline / Live" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/10.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="support.imgDashboard"></span>
+                    <span class="badge badge--muted">10.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== OFFLINE / LIVE ===================== -->
+        <section class="guide-section" id="status">
+            <h2 class="guide-section__title" data-i18n="support.status"></h2>
+
+            <div class="kpi-box">
+                <p data-i18n="support.statusDesc" style="margin-bottom:0"></p>
+                <div class="kpi-box__status">
+                    <span class="kpi-box__dot"></span>
+                    <span>Offline</span>
+                    <span>→</span>
+                    <span>Live</span>
+                </div>
+            </div>
+
+            <div class="live-warning">
+                <div class="live-warning__icon">🔴</div>
+                <div data-i18n="support.liveWarning"></div>
+            </div>
+        </section>
+
+        <!-- ===================== LIVE CHAT PLACEHOLDER ===================== -->
+        <section class="guide-section" id="live-chat">
+            <div class="live-placeholder">
+                <h3 data-i18n="support.livePlaceholder"></h3>
+                <p data-i18n="support.livePlaceholderDesc"></p>
+            </div>
+        </section>
+
+        <!-- Prev / Next -->
+        <nav class="pager" aria-label="Page navigation">
+            <a class="btn btn--ghost" href="city-dashboard.html">
+                <span>‹</span> <span data-i18n="common.prev"></span>
+            </a>
+            <a class="btn" href="system-guide.html">
+                <span data-i18n="common.next"></span> <span>›</span>
+            </a>
+        </nav>
+
     </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+        <button class="icon-btn lightbox__close" data-action="close-lightbox" aria-label="Close">✕</button>
+        <img id="lightbox-img" alt="" />
+    </div>
+
     <script type="module" src="../js/main.js"></script>
+    <script type="module" src="../js/page-support-dashboard.js"></script>
 </body>
 
 </html>
