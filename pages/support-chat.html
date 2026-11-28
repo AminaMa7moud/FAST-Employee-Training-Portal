@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support Chat Dashboard — FAST</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/pages/system-guide.css" />
+    <link rel="stylesheet" href="../css/pages/support-dashboard.css" />
+</head>
+
+<body data-base="../" data-page-id="support-chat">
+
+    <div class="page">
+
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="../index.html" data-i18n="nav.home"></a>
+            <span class="sep">/</span>
+            <a href="system-guide.html" data-i18n="nav.systemGuide"></a>
+            <span class="sep">/</span>
+            <a href="support-dashboard.html" data-i18n="support.title"></a>
+            <span class="sep">/</span>
+            <span data-i18n="live.title"></span>
+        </nav>
+
+        <!-- Hero -->
+        <header class="guide-hero">
+            <h1 class="guide-hero__title" data-i18n="live.title"></h1>
+            <p class="guide-hero__text" data-i18n="live.hero"></p>
+        </header>
+
+        <!-- Intro -->
+        <section class="guide-section">
+            <p data-i18n="live.intro"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/1.png"
+                    alt="Order receipt overview" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/1.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgReceipt"></span>
+                    <span class="badge badge--muted">1.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== ORDER INFO ===================== -->
+        <section class="guide-section" id="order-info">
+            <h2 class="guide-section__title" data-i18n="live.orderInfo"></h2>
+            <p data-i18n="live.orderInfoDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/2.png" alt="Order Info" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/2.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgOrderInfo"></span>
+                    <span class="badge badge--muted">2.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== ORDER (RIGHT SIDE) ===================== -->
+        <section class="guide-section" id="order-right">
+            <h2 class="guide-section__title" data-i18n="live.orderRight"></h2>
+            <p data-i18n="live.orderRightDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/3.png"
+                    alt="Order details on the right" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/3.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgOrderRight"></span>
+                    <span class="badge badge--muted">3.png</span>
+                </figcaption>
+            </figure>
+
+            <p data-i18n="live.fullReceiptDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/4.png"
+                    alt="Show full receipt icon" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/4.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgFullReceiptIcon"></span>
+                    <span class="badge badge--muted">4.png</span>
+                </figcaption>
+            </figure>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/5.png" alt="Full receipt" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/5.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgFullReceipt"></span>
+                    <span class="badge badge--muted">5.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== ORDER ACTIONS ===================== -->
+        <section class="guide-section" id="order-actions">
+            <h2 class="guide-section__title" data-i18n="live.orderActions"></h2>
+            <p data-i18n="live.orderActionsDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/6.png" alt="Order Actions menu" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/6.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgOrderActions"></span>
+                    <span class="badge badge--muted">6.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- 1. Cancel Order -->
+            <h3 class="live-subtitle" data-i18n="live.cancelOrder"></h3>
+            <p data-i18n="live.cancelOrderDesc"></p>
+
+            <ul class="live-list">
+                <li><strong data-i18n="live.cancelReason1Label"></strong>: <span
+                        data-i18n="live.cancelReason1Desc"></span></li>
+                <li><strong data-i18n="live.cancelReason2Label"></strong>: <span
+                        data-i18n="live.cancelReason2Desc"></span></li>
+                <li><strong data-i18n="live.cancelReason3Label"></strong>: <span
+                        data-i18n="live.cancelReason3Desc"></span></li>
+            </ul>
+
+            <div class="alert alert--warning" role="alert">
+                <div class="alert__icon">⚠️</div>
+                <div>
+                    <div class="alert__title" data-i18n="common.important"></div>
+                    <p style="margin:0" data-i18n="live.cancelReadyNote"></p>
+                </div>
+            </div>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/7.png" alt="Cancel Order" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/7.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgCancelOrder"></span>
+                    <span class="badge badge--muted">7.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- 2. Create Task -->
+            <h3 class="live-subtitle" data-i18n="live.createTask"></h3>
+            <p data-i18n="live.createTaskDesc"></p>
+
+            <ul class="live-list">
+                <li data-i18n="live.createTaskRule1"></li>
+                <li data-i18n="live.createTaskRule2"></li>
+                <li data-i18n="live.createTaskRule3"></li>
+            </ul>
+
+            <div class="alert alert--info" role="alert">
+                <div class="alert__icon">💡</div>
+                <div>
+                    <div class="alert__title" data-i18n="common.note"></div>
+                    <p style="margin:0" data-i18n="live.createTaskPricing"></p>
+                </div>
+            </div>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/8.png" alt="Create Task" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/8.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgCreateTask"></span>
+                    <span class="badge badge--muted">8.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- 3. Order Time -->
+            <h3 class="live-subtitle" data-i18n="live.orderTime"></h3>
+            <p data-i18n="live.orderTimeDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/9.png" alt="Order Time" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/9.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgOrderTime"></span>
+                    <span class="badge badge--muted">9.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- 4. Action -->
+            <h3 class="live-subtitle" data-i18n="live.action"></h3>
+            <p data-i18n="live.actionDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/10.png" alt="Action" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/10.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgAction"></span>
+                    <span class="badge badge--muted">10.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- 5. Edit Tel -->
+            <h3 class="live-subtitle" data-i18n="live.editTel"></h3>
+            <p data-i18n="live.editTelDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/11.png" alt="Edit Tel" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/11.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgEditTel"></span>
+                    <span class="badge badge--muted">11.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== CHAT & CUSTOMER ===================== -->
+        <section class="guide-section" id="chat-customer">
+            <h2 class="guide-section__title" data-i18n="live.chatCustomer"></h2>
+
+            <!-- Order Chat -->
+            <h3 class="live-subtitle" data-i18n="live.orderChat"></h3>
+            <p data-i18n="live.orderChatDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/12.png" alt="Order Chat" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/12.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgOrderChat"></span>
+                    <span class="badge badge--muted">12.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- Chat -->
+            <h3 class="live-subtitle" data-i18n="live.chat"></h3>
+            <p data-i18n="live.chatDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/13.png" alt="Customer Chat" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/13.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgChat"></span>
+                    <span class="badge badge--muted">13.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- Orders -->
+            <h3 class="live-subtitle" data-i18n="live.ordersHistory"></h3>
+            <p data-i18n="live.ordersHistoryDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/14.png" alt="Previous orders" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/14.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgOrdersHistory"></span>
+                    <span class="badge badge--muted">14.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- Order Status -->
+            <h3 class="live-subtitle" data-i18n="live.orderStatus"></h3>
+            <p data-i18n="live.orderStatusDesc"></p>
+
+            <div class="alert alert--info" role="alert">
+                <div class="alert__icon">📦</div>
+                <div>
+                    <div class="alert__title" data-i18n="live.pickupToDeliveryTitle"></div>
+                    <p style="margin:0" data-i18n="live.pickupToDeliveryDesc"></p>
+                    <ol style="margin:8px 0 0;padding-inline-start:1.2em">
+                        <li data-i18n="live.pickupStep1"></li>
+                        <li data-i18n="live.pickupStep2"></li>
+                        <li data-i18n="live.pickupStep3"></li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="alert alert--warning" role="alert">
+                <div class="alert__icon">⚠️</div>
+                <div>
+                    <div class="alert__title" data-i18n="common.important"></div>
+                    <p style="margin:0" data-i18n="live.creditNoDelivery"></p>
+                </div>
+            </div>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/15.png"
+                    alt="Order status and pickup-to-delivery" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/15.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgOrderStatus"></span>
+                    <span class="badge badge--muted">15.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- Delivery Chat -->
+            <h3 class="live-subtitle" data-i18n="live.deliveryChat"></h3>
+            <p data-i18n="live.deliveryChatDesc"></p>
+
+            <!-- Add Delivery Note -->
+            <h3 class="live-subtitle" data-i18n="live.addDeliveryNote"></h3>
+            <p data-i18n="live.addDeliveryNoteDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/16.png" alt="Add Delivery Note" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/16.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgAddDeliveryNote"></span>
+                    <span class="badge badge--muted">16.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== MONEY & FEES ===================== -->
+        <section class="guide-section" id="money-fees">
+            <h2 class="guide-section__title" data-i18n="live.moneyFees"></h2>
+            <p data-i18n="live.moneyFeesDesc"></p>
+
+            <div class="compare">
+                <div class="compare__card compare__card--accent">
+                    <div class="compare__title" data-i18n="live.moneyApprove"></div>
+                    <p class="compare__text" data-i18n="live.moneyApproveDesc"></p>
+                </div>
+                <div class="compare__card">
+                    <div class="compare__title" data-i18n="live.creditApprove"></div>
+                    <p class="compare__text" data-i18n="live.creditApproveDesc"></p>
+                </div>
+            </div>
+
+            <div class="alert alert--warning" role="alert">
+                <div class="alert__icon">⚠️</div>
+                <div>
+                    <div class="alert__title" data-i18n="common.important"></div>
+                    <ul style="margin:0;padding-inline-start:1.2em">
+                        <li data-i18n="live.moneyNote1"></li>
+                        <li data-i18n="live.moneyNote2"></li>
+                        <li data-i18n="live.moneyNote3"></li>
+                    </ul>
+                </div>
+            </div>
+
+            <p data-i18n="live.moneySteps"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/17.png" alt="Send money approve" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/17.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgMoneyApprove"></span>
+                    <span class="badge badge--muted">17.png</span>
+                </figcaption>
+            </figure>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/18.png" alt="Send credit approve" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/18.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgCreditApprove"></span>
+                    <span class="badge badge--muted">18.png</span>
+                </figcaption>
+            </figure>
+
+            <p data-i18n="live.fastGoDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/19.png"
+                    alt="FAST GO vs Market place" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/19.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgFastGo"></span>
+                    <span class="badge badge--muted">19.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== USER INFO ===================== -->
+        <section class="guide-section" id="user-info">
+            <h2 class="guide-section__title" data-i18n="live.userInfo"></h2>
+            <p data-i18n="live.userInfoDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/20.png" alt="User Info" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/20.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgUserInfo"></span>
+                    <span class="badge badge--muted">20.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- Fast Wallet -->
+            <h3 class="live-subtitle" data-i18n="live.fastWallet"></h3>
+            <p data-i18n="live.fastWalletDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/21.png" alt="Fast Wallet" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/21.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgFastWallet"></span>
+                    <span class="badge badge--muted">21.png</span>
+                </figcaption>
+            </figure>
+
+            <!-- Edit Phone Number -->
+            <h3 class="live-subtitle" data-i18n="live.editPhoneNumber"></h3>
+            <p data-i18n="live.editPhoneNumberDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/22.png" alt="Edit Phone Number" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/22.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgEditPhoneNumber"></span>
+                    <span class="badge badge--muted">22.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== UPDATE CHAT TYPE ===================== -->
+        <section class="guide-section" id="update-chat-type">
+            <h2 class="guide-section__title" data-i18n="live.updateChatType"></h2>
+            <p data-i18n="live.updateChatTypeDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/23.png" alt="Update Chat Type" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/23.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgUpdateChatType"></span>
+                    <span class="badge badge--muted">23.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== WHATSAPP ===================== -->
+        <section class="guide-section" id="whatsapp">
+            <h2 class="guide-section__title" data-i18n="live.whatsapp"></h2>
+            <p data-i18n="live.whatsappDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/24.png" alt="WhatsApp" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/24.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgWhatsapp"></span>
+                    <span class="badge badge--muted">24.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===================== MORE ACTION ===================== -->
+        <section class="guide-section" id="more-action">
+            <h2 class="guide-section__title" data-i18n="live.moreAction"></h2>
+            <p data-i18n="live.moreActionDesc"></p>
+
+            <figure class="shot">
+                <img class="shot__img" src="../assets/images/support-dashboard/live/25.png" alt="Allow image upload" />
+                <div class="shot__placeholder" hidden>
+                    <div><strong
+                            data-i18n="common.placeholder"></strong><span>assets/images/support-dashboard/live/25.png</span>
+                    </div>
+                </div>
+                <figcaption class="shot__caption">
+                    <span data-i18n="live.imgAllowImageUpload"></span>
+                    <span class="badge badge--muted">25.png</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- Prev / Next -->
+        <nav class="pager" aria-label="Page navigation">
+            <a class="btn btn--ghost" href="support-dashboard.html">
+                <span>‹</span> <span data-i18n="common.prev"></span>
+            </a>
+            <a class="btn" href="customer-cases.html">
+                <span data-i18n="common.next"></span> <span>›</span>
+            </a>
+        </nav>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+        <button class="icon-btn lightbox__close" data-action="close-lightbox" aria-label="Close">✕</button>
+        <img id="lightbox-img" alt="" />
+    </div>
+
+    <script type="module" src="../js/main.js"></script>
+    <script type="module" src="../js/page-support-chat.js"></script>
+</body>
+
+</html>

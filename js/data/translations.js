@@ -257,7 +257,9 @@ export const translations = {
     "support.imgSwapSend": "زر Send Request",
     "support.imgKpi": "KPI Dashboard — التقييم الشهري يوم بيوم",
     "support.imgDashboard": "الداش بتاعتك بعد Continue (Offline / Live)",
+    "support.openLiveGuide": "افتح شرح Support Chat Dashboard",
 
+    
     // ================= CUSTOMER CASES =================
     "cases.title": "الحالات الخاصة بالعملاء",
     "cases.intro":
@@ -335,6 +337,174 @@ export const translations = {
     "guide.tipTitle": "ابدأ من الأول",
     "guide.tipText":
       "اتعلم المراحل بالترتيب عشان تبني فهم متكامل. تقدر ترجع لأي مرحلة في أي وقت من القائمة الجانبية.",
+
+    // ================= SUPPORT CHAT DASHBOARD (LIVE) =================
+    "live.title": "Support Chat Dashboard",
+    "live.hero":
+      "دليلك الشامل لشرح داشبورد الشات اللي بتدخله بعد ما تحوّل حالتك لـ Live.",
+    "live.intro":
+      "أول ما تحوّل حالتك من Offline لـ Live، بتدخل على Support Chat Dashboard. هنا هتلاقي كل عميل داخل يستفسر عن أوردر — هتلاقي الريسيت بتاعه وكل الأدوات اللي محتاجها للتعامل معاه.",
+    "live.imgReceipt": "شكل الريسيت داخل الشات",
+
+    // Order Info
+    "live.orderInfo": "Order Info",
+    "live.orderInfoDesc":
+      "هنا بيظهر كل بيانات العميل على الأوردر، وكمان عندك اسم ورقم الطيار اللي متعين على الأوردر.",
+    "live.imgOrderInfo": "Order Info — بيانات العميل والطيار",
+
+    // Order (right)
+    "live.orderRight": "الأوردر اللي العميل طالبه",
+    "live.orderRightDesc":
+      "على اليمين هتلاقي الأوردر اللي العميل طالبه بتفاصيله.",
+    "live.imgOrderRight": "الأوردر على اليمين",
+    "live.fullReceiptDesc":
+      "لو عايز تشوف الريسيت كامل زي اللي بيظهر للمطعم، اضغط على الأيقونة الموضحة في الصورة اللي تحت.",
+    "live.imgFullReceiptIcon": "أيقونة عرض الريسيت كامل",
+    "live.imgFullReceipt": "الريسيت الكامل زي ما بيظهر للمطعم",
+
+    // Order Actions
+    "live.orderActions": "Order Actions",
+    "live.orderActionsDesc":
+      "هنا بتلاقي كل الإجراءات اللي ممكن تعملها على الأوردر.",
+    "live.imgOrderActions": "قائمة Order Actions",
+
+    // Cancel Order
+    "live.cancelOrder": "إلغاء الأوردر",
+    "live.cancelOrderDesc": "لما تختار إلغاء الأوردر، بتختار حسب حالة الإلغاء:",
+    "live.cancelReason1Label": "رغبة عميل",
+    "live.cancelReason1Desc":
+      "لو العميل عايز يلغي برغبته، بتختار (أخرى) وتكتب في التفاصيل (رغبة عميل).",
+    "live.cancelReason2Label": "خرج للتوصيل",
+    "live.cancelReason2Desc": "لو المندوب قالك إنه في الطريق للعميل.",
+    "live.cancelReason3Label": "جاهز للطيار",
+    "live.cancelReason3Desc":
+      "لو المطعم مش عامل Ready وقالك الأوردر جاهز، فبتعمله جاهز من عندك.",
+    "live.cancelReadyNote":
+      "خد بالك: لما تعمل (جاهز للطيار)، بيظهر اسم اللي عمل Ready.",
+    "live.imgCancelOrder": "اختيارات Cancel Order",
+
+    // Create Task
+    "live.createTask": "Create Task",
+    "live.createTaskDesc":
+      "بتستخدمها لو المطعم طلّع الأوردر ناقص، فبنبعت مندوب تاني على نفس الأوردر، وإحنا اللي بنكتب التفاصيل بنفسنا للمندوب وكمان بنحدد سعر التوصيل.",
+    "live.createTaskRule1":
+      "بتكتب تفاصيل ليه عملت التاسك، وخد بالك من اللي بتكتبه.",
+    "live.createTaskRule2": "بعدها اختار المندوب اللي هيوصل لمين الأول.",
+    "live.createTaskRule3": "وركّز تعمل التاسك محمّل على مين.",
+    "live.createTaskPricing":
+      "لو تاسك تبديل دبلر السعر — يعني لو التوصيل 30 هيبقى 60. أما لو تاسك نواقص فهيبقى بسعر توصيل عادي.",
+    "live.imgCreateTask": "نموذج Create Task",
+
+    // Order Time
+    "live.orderTime": "Order Time",
+    "live.orderTimeDesc":
+      "دي بتجبلك الوقت اللي خده الأوردر عمومًا — من حيث أخذ وقت قد إيه وهو في التحضير، ووقت قد إيه في الطريق، واتسلم إمتى، وهكذا.",
+    "live.imgOrderTime": "Order Time",
+
+    // Action
+    "live.action": "Action",
+    "live.actionDesc":
+      "لو عميل دخل شات ولقيته مثلًا نصاب وبيحور، وانت قفلت معاه، عشان اللي بعدك يكون فاهم انت عملت إيه مع العميل — اكتب في الأكشن اللي انت عملته مع العميل، بحيث كل حاجة تبقى واضحة للي بعدك. وبرضو لو تم التواصل مع العميل واتساب لتوضيح صورة، أو تم التواصل مع العميل تليفون، بيتم شرح ما تم مع العميل.",
+    "live.imgAction": "كتابة الإجراء في Action",
+
+    // Edit Tel
+    "live.editTel": "Edit Tel",
+    "live.editTelDesc":
+      "لو عميل عايز يغير رقمه على الأوردر، بنختار الاختيار دا ونضيف الرقم، وهتلاقي الرقم اتغير على الأوردر.",
+    "live.imgEditTel": "Edit Tel",
+
+    // Chat & Customer
+    "live.chatCustomer": "Chat & Customer",
+
+    "live.orderChat": "Order Chat",
+    "live.orderChatDesc": "دا الشات اللي بينك وبين اللوجيستك على الأوردر دا.",
+    "live.imgOrderChat": "Order Chat",
+
+    "live.chat": "Chat",
+    "live.chatDesc": "شات العميل خاص بتيم الداش.",
+    "live.imgChat": "Chat — شات العميل",
+
+    "live.ordersHistory": "Orders",
+    "live.ordersHistoryDesc": "دا أوردرات العميل القديمة.",
+    "live.imgOrdersHistory": "أوردرات العميل القديمة",
+
+    "live.orderStatus": "حالة الأوردر",
+    "live.orderStatusDesc":
+      "دي نفس الحاجات اللي موجودة في Order Actions — خرج للتوصيل، تم التوصيل، إلغاء، إلخ. وانت اللي بتقدر تتحكم فيها. مثلًا لو مطعم محتاج يعمل أبديت على الأوردر إنه ريدي، ممكن نعملها من خلال حالة الأوردر هنا.",
+    "live.pickupToDeliveryTitle": "مثال: تحويل أوردر من استلام فرع إلى توصيل",
+    "live.pickupToDeliveryDesc":
+      "نفترض إن في عميل طالب أوردر استلام فرع، ودخل للدعم وقال إنه عايزه توصيل — هنعمل إيه؟ هتخش على حالة الأوردر، هيظهرلك (تحويل الأوردر توصيل)، وكل اللي هتعمله:",
+    "live.pickupStep1": "تختار عنوان العميل.",
+    "live.pickupStep2": "تعمل إرسال.",
+    "live.pickupStep3": "تبلغ اللوجيستك يعين مندوب على الأوردر.",
+    "live.creditNoDelivery":
+      "خد بالك: لو الأوردر كريدت، مينفعش يتحول توصيل لأنه بالفعل اتدفع تمنه.",
+    "live.imgOrderStatus": "حالة الأوردر + تحويل توصيل",
+
+    "live.deliveryChat": "Delivery Chat",
+    "live.deliveryChatDesc":
+      "دا الشات بين المندوب ودعم اللوجيستك، خاص بيهم فقط، ومش متاح اكسس ليك.",
+
+    "live.addDeliveryNote": "Add Delivery Note",
+    "live.addDeliveryNoteDesc":
+      "لو عايز تبلغ المندوب حاجة مهمة — زي إن العميل عايز يغير رقمه، أو العميل طالب تزويد — بتستخدم الخيار دا.",
+    "live.imgAddDeliveryNote": "Add Delivery Note",
+
+    // Money & Fees
+    "live.moneyFees": "Money & Fees",
+    "live.moneyFeesDesc": "لو عايز تعوّض عميل، عندك طريقتين للتعويض:",
+    "live.moneyApprove": "Send money approve",
+    "live.moneyApproveDesc": "لو عايز يتعوّض على محفظة الأبلكيشن.",
+    "live.creditApprove": "Send credit approve",
+    "live.creditApproveDesc":
+      "لو عايز على محفظة تانية — سواء إنستاباي، محفظة إلكترونية، أو فيزا.",
+    "live.moneyNote1": "ركّز في البيانات كويس واحسب المبلغ كويس جدًا.",
+    "live.moneyNote2": "ركّز هو محمّل على مين.",
+    "live.moneyNote3":
+      "لو أوردر ملغي وهو كريدت، فبيبقى محمّل على فاست مش المطعم.",
+    "live.moneySteps":
+      "اختار وسيلة الإرسال الأول، وبعد كده ابدأ ضيف بيانات الإرسال.",
+    "live.imgMoneyApprove": "Send money approve",
+    "live.imgCreditApprove": "Send credit approve",
+
+    "live.fastGoDesc":
+      "الـ FAST GO معناه إن إحنا اللي بنوصل لنفسنا. أما لو لقيت في الريسيت (Market place)، اعرف ساعتها إن المطعم هو اللي بيوصل لنفسه.",
+    "live.imgFastGo": "FAST GO vs Market place",
+
+    // User Info
+    "live.userInfo": "User Info",
+    "live.userInfoDesc":
+      "بيظهر بيانات العميل هنا، وفي حاجات متكررة — خد بالك، هنتكلم على أهمهم بس.",
+    "live.imgUserInfo": "User Info",
+
+    "live.fastWallet": "Fast Wallet",
+    "live.fastWalletDesc":
+      "دي محفظة العميل الشخصية، هتقدر تشوف فيها كام، وصرف قد إيه، ونزل فيها كام.",
+    "live.imgFastWallet": "Fast Wallet",
+
+    "live.editPhoneNumber": "Edit Phone Number",
+    "live.editPhoneNumberDesc":
+      "لو عميل قالك إنه عايز يغير رقم موبايله من على الأكونت نفسه، بنعمله من الاختيار دا.",
+    "live.imgEditPhoneNumber": "Edit Phone Number",
+
+    // Update Chat Type
+    "live.updateChatType": "Update Chat Type",
+    "live.updateChatTypeDesc":
+      "تايب الشات دا هو نوع الشات اللي دخلك وانت حليت معاه على إيه، وبتختاره على حسب العميل كان استفساره إيه. ودي تايب الشات كلها اللي عندنا.",
+    "live.imgUpdateChatType": "Update Chat Type",
+
+    // WhatsApp
+    "live.whatsapp": "WhatsApp",
+    "live.whatsappDesc":
+      "دا واتساب الخاص بالمطعم اللي العميل دا بيستفسر عنه، واحنا بنسهّلها عليك، ولسه في تحديثات أكتر قدام عشان نغطي كل المطاعم اللي على السيستم.",
+    "live.imgWhatsapp": "WhatsApp الخاص بالمطعم",
+
+    // More Action
+    "live.moreAction": "More Action",
+    "live.moreActionDesc":
+      "في القسم دا مش هتستخدم غير أوبشن واحد بس، وهو Allow image upload.",
+    "live.imgAllowImageUpload":
+      "Allow image upload — بيخلي العميل يقدر يبعت صورة وهو في الشات",
   },
 
   en: {
@@ -603,6 +773,7 @@ export const translations = {
     "support.imgSwapSend": "Send Request button",
     "support.imgKpi": "KPI Dashboard — monthly evaluation day by day",
     "support.imgDashboard": "Your dashboard after Continue (Offline / Live)",
+    "support.openLiveGuide": "Open the Support Chat Dashboard guide",
 
     // ================= CUSTOMER CASES =================
     "cases.title": "Special Customer Cases",
@@ -684,5 +855,167 @@ export const translations = {
     "guide.tipTitle": "Start from the beginning",
     "guide.tipText":
       "Learn the stages in order to build a complete understanding. You can return to any stage at any time from the sidebar.",
+
+    // ================= SUPPORT CHAT DASHBOARD (LIVE) =================
+    "live.title": "Support Chat Dashboard",
+    "live.hero":
+      "A complete guide to the chat dashboard you enter after switching your status to Live.",
+    "live.intro":
+      "As soon as you switch from Offline to Live, you enter the Support Chat Dashboard. Here you'll find every customer asking about an order — the receipt and all the tools you need to handle them.",
+    "live.imgReceipt": "Receipt inside the chat",
+
+    "live.orderInfo": "Order Info",
+    "live.orderInfoDesc":
+      "This shows all the customer's order information, plus the name and number of the assigned driver.",
+    "live.imgOrderInfo": "Order Info — customer and driver",
+
+    "live.orderRight": "The order the customer placed",
+    "live.orderRightDesc":
+      "On the right you'll find the order the customer placed with its details.",
+    "live.imgOrderRight": "The order on the right",
+    "live.fullReceiptDesc":
+      "If you want to view the receipt in full — the same one shown to the restaurant — click the icon shown in the image below.",
+    "live.imgFullReceiptIcon": "Show full receipt icon",
+    "live.imgFullReceipt": "The full receipt as shown to the restaurant",
+
+    "live.orderActions": "Order Actions",
+    "live.orderActionsDesc":
+      "Here you'll find all the actions you can perform on the order.",
+    "live.imgOrderActions": "Order Actions menu",
+
+    "live.cancelOrder": "Cancel Order",
+    "live.cancelOrderDesc":
+      "When you choose Cancel Order, you select based on the cancellation case:",
+    "live.cancelReason1Label": "Customer request",
+    "live.cancelReason1Desc":
+      "If the customer wants to cancel voluntarily, choose (Other) and write (Customer request) in the details.",
+    "live.cancelReason2Label": "Out for delivery",
+    "live.cancelReason2Desc":
+      "If the driver told you he's on the way to the customer.",
+    "live.cancelReason3Label": "Ready for driver",
+    "live.cancelReason3Desc":
+      "If the restaurant didn't mark it Ready and told you the order is ready, you mark it ready on your end.",
+    "live.cancelReadyNote":
+      "Note: when you mark (Ready for driver), the name of whoever set it Ready will appear.",
+    "live.imgCancelOrder": "Cancel Order options",
+
+    "live.createTask": "Create Task",
+    "live.createTaskDesc":
+      "Used when the restaurant hands over an incomplete order — we send another driver on the same order, write the details ourselves for the driver, and set the delivery fee.",
+    "live.createTaskRule1":
+      "Write the reason you created the task — be careful what you write.",
+    "live.createTaskRule2":
+      "Then choose the driver — who will reach whom first.",
+    "live.createTaskRule3": "Focus on who the task is loaded on.",
+    "live.createTaskPricing":
+      "For a swap task the price doubles — e.g. if delivery is 30, it becomes 60. For an items-missing task, it's a normal delivery fee.",
+    "live.imgCreateTask": "Create Task form",
+
+    "live.orderTime": "Order Time",
+    "live.orderTimeDesc":
+      "Shows the total time the order took — how long it was in preparation, how long on the road, when it was delivered, and so on.",
+    "live.imgOrderTime": "Order Time",
+
+    "live.action": "Action",
+    "live.actionDesc":
+      "If a customer comes into chat and, say, is manipulative or evasive, and you close with them — write in Action what you did with the customer so the next person understands. Also, if the customer was contacted via WhatsApp to clarify a photo, or contacted by phone, describe what happened with them.",
+    "live.imgAction": "Writing an action",
+
+    "live.editTel": "Edit Tel",
+    "live.editTelDesc":
+      "If the customer wants to change their number on the order, choose this option, add the number, and the number on the order will be updated.",
+    "live.imgEditTel": "Edit Tel",
+
+    "live.chatCustomer": "Chat & Customer",
+
+    "live.orderChat": "Order Chat",
+    "live.orderChatDesc":
+      "The chat between you and Logistics about this order.",
+    "live.imgOrderChat": "Order Chat",
+
+    "live.chat": "Chat",
+    "live.chatDesc": "The customer's chat, owned by the dashboard team.",
+    "live.imgChat": "Chat — customer chat",
+
+    "live.ordersHistory": "Orders",
+    "live.ordersHistoryDesc": "The customer's previous orders.",
+    "live.imgOrdersHistory": "Customer's previous orders",
+
+    "live.orderStatus": "Order Status",
+    "live.orderStatusDesc":
+      "Same statuses found in Order Actions — Out for Delivery, Delivered, Cancelled, etc. You control them from here. For example, if a restaurant needs to update the order to Ready, you can do it from Order Status here.",
+    "live.pickupToDeliveryTitle":
+      "Example: converting an order from pickup to delivery",
+    "live.pickupToDeliveryDesc":
+      "Suppose a customer placed a pickup order, then came to support saying they want it delivered — what do we do? Open Order Status and you'll see (Convert order to delivery). All you have to do:",
+    "live.pickupStep1": "Select the customer's address.",
+    "live.pickupStep2": "Press Send.",
+    "live.pickupStep3": "Notify Logistics to assign a driver to the order.",
+    "live.creditNoDelivery":
+      "Note: if the order is Credit, it can't be converted to delivery because it's already been paid for.",
+    "live.imgOrderStatus": "Order Status + pickup-to-delivery",
+
+    "live.deliveryChat": "Delivery Chat",
+    "live.deliveryChatDesc":
+      "The chat between the driver and Logistics support — only available to them, not to you.",
+
+    "live.addDeliveryNote": "Add Delivery Note",
+    "live.addDeliveryNoteDesc":
+      "If you want to tell the driver something important — e.g. the customer wants to change their number, or the customer asked for an add-on — use this option.",
+    "live.imgAddDeliveryNote": "Add Delivery Note",
+
+    "live.moneyFees": "Money & Fees",
+    "live.moneyFeesDesc":
+      "If you want to compensate a customer, you have two ways:",
+    "live.moneyApprove": "Send money approve",
+    "live.moneyApproveDesc":
+      "If the compensation is credited to the application wallet.",
+    "live.creditApprove": "Send credit approve",
+    "live.creditApproveDesc":
+      "If the compensation is credited to another wallet — InstaPay, e-wallet, or Visa.",
+    "live.moneyNote1":
+      "Review the data carefully and calculate the amount very precisely.",
+    "live.moneyNote2": "Pay attention to who it's loaded on.",
+    "live.moneyNote3":
+      "If the order is cancelled and it's Credit, it's loaded on FAST, not the restaurant.",
+    "live.moneySteps":
+      "Choose the sending method first, then add the sending details.",
+    "live.imgMoneyApprove": "Send money approve",
+    "live.imgCreditApprove": "Send credit approve",
+
+    "live.fastGoDesc":
+      "FAST GO means we deliver it ourselves. If you see (Market place) on the receipt, the restaurant delivers it themselves.",
+    "live.imgFastGo": "FAST GO vs Market place",
+
+    "live.userInfo": "User Info",
+    "live.userInfoDesc":
+      "Customer info appears here — some items are repeated, so we'll only cover the most important ones.",
+    "live.imgUserInfo": "User Info",
+
+    "live.fastWallet": "Fast Wallet",
+    "live.fastWalletDesc":
+      "The customer's personal wallet — see the balance, how much was spent, and how much was added.",
+    "live.imgFastWallet": "Fast Wallet",
+
+    "live.editPhoneNumber": "Edit Phone Number",
+    "live.editPhoneNumberDesc":
+      "If a customer says they want to change their mobile number from the account itself, use this option.",
+    "live.imgEditPhoneNumber": "Edit Phone Number",
+
+    "live.updateChatType": "Update Chat Type",
+    "live.updateChatTypeDesc":
+      "Chat Type is the type of the chat that reached you and what you resolved it for — you select it based on the customer's inquiry. These are all the chat types we have.",
+    "live.imgUpdateChatType": "Update Chat Type",
+
+    "live.whatsapp": "WhatsApp",
+    "live.whatsappDesc":
+      "The WhatsApp of the restaurant this customer is asking about — we make it easy for you, and more updates are coming to cover all restaurants on the system.",
+    "live.imgWhatsapp": "Restaurant's WhatsApp",
+
+    "live.moreAction": "More Action",
+    "live.moreActionDesc":
+      "In this section you'll only use one option: Allow image upload.",
+    "live.imgAllowImageUpload":
+      "Allow image upload — lets the customer send an image in the chat",
   },
 };

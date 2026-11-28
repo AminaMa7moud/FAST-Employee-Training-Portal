@@ -171,3 +171,31 @@
         flex-direction: column;
     }
 }
+
+
+/* ============================================================
+   Support Chat Dashboard page extras
+   ============================================================ */
+
+.live-subtitle {
+    font-size: 1.05rem;
+    font-weight: 800;
+    margin: var(--sp-5) 0 var(--sp-2);
+    color: var(--accent);
+    padding-bottom: 4px;
+    border-bottom: 1px dashed var(--border);
+}
+
+.live-list {
+    margin: 0 0 var(--sp-3);
+    padding-inline-start: 1.4em;
+    color: var(--text);
+}
+
+.live-list li {
+    margin-bottom: 6px;
+}
+
+.live-list strong {
+    color: var(--text);
+}
