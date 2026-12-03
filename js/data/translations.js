@@ -23,7 +23,7 @@ export const translations = {
 
     // Toggles
     "toggle.theme": "تبديل الوضع",
-    "toggle.lang": "English",
+    "toggle.lang": "En",
 
     // Footer
     "footer.text": "بوابة تدريب داخلي لموظفي FAST — للاستخدام الداخلي فقط.",
@@ -524,7 +524,7 @@ export const translations = {
 
     // Toggles
     "toggle.theme": "Toggle theme",
-    "toggle.lang": "العربية",
+    "toggle.lang": "Ar",
 
     // Footer
     "footer.text":
